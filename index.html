@@ -5,33 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Oisín O'Dowd | Emerging Software Professional — Careers Lab Portfolio</title>
   <meta name="description" content="Professional portfolio documenting growth as an emerging software professional: values, industry learning, Career Connect, citizenship, development and future goals. UL Careers Lab Assignment 1 (50%)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="bg-grid" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to main content</a>
-
-  <!-- ============================================================
-    CAREERS LAB PORTFOLIO TEMPLATE — HOW TO FILL THIS IN
-    ------------------------------------------------------------
-    1. Search for TODO: in this file — every slot you must edit.
-    2. Keep total reflection words 1,500–2,000 (excl. evidence/CV/appendices).
-       Live counters are under each section + a total in the sticky bar.
-    3. Replace [BRACKETED] placeholders, delete these HTML comments before submit.
-    4. Evidence: replace src/alt in the <figure> blocks, keep captions factual.
-    5. Submit: (a) site URL via MS Form + (b) Print to PDF (Cmd/Ctrl+P) to Brightspace.
-       LinkedIn link must stay clearly visible (header + About + footer).
-  ============================================================= -->
-
   <div class="progress-bar" aria-hidden="true"><span id="scrollProgress"></span></div>
 
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="Back to top">
         <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
-        <span class="brand-text"><strong>Oisín O'Dowd</strong><small>Emerging Software Professional · UL ISE</small></span>
+        <span class="brand-text">
+          <strong>Oisín O'Dowd</strong>
+          <small>UL ISE · Software Engineering</small>
+        </span>
       </a>
+
       <nav class="site-nav" aria-label="Portfolio sections">
-        <button class="nav-toggle" aria-expanded="false" aria-controls="navList">Menu</button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navList">Menu</button>
         <ul id="navList">
           <li><a href="#about">About</a></li>
           <li><a href="#values">Values</a></li>
@@ -42,177 +37,225 @@
           <li><a href="#future">Next</a></li>
         </ul>
       </nav>
+
       <div class="header-cta">
-        <!-- TODO: paste your real LinkedIn URL in all three linkedin links -->
-        <a class="btn btn-linkedin" href="https://www.linkedin.com/in/ois%C3%ADn-o-dowd-33268328a/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="btn btn-primary" href="#contact">Contact</a>
+        <button class="btn-icon no-print" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle Light / Dark theme">
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a class="btn btn-linkedin btn-sm" href="https://www.linkedin.com/in/ois%C3%ADn-o-dowd-33268328a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-primary btn-sm" href="#contact">Contact</a>
       </div>
-    </div>
-    <div class="word-ticker wrap" role="status" aria-live="polite">
-      <span><strong id="totalWords">0</strong> / 1,500–2,000 words</span>
-      <span class="dot" aria-hidden="true">•</span>
-      <span id="tickerStatus">Add reflection text to each section — counters update live.</span>
     </div>
   </header>
 
   <main id="main">
-    <!-- ================= HERO / ABOUT ME (20%) — 150-250 words ================= -->
-    <section id="top" class="hero wrap" aria-labelledby="hero-title">
+    <!-- ================= HERO ================= -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
       <canvas id="field-canvas" aria-hidden="true"></canvas>
-      <div class="hero-grid">
+      <div class="hero-spotlight" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">UL Careers Lab · Professional Portfolio · Assignment 1 (50%)</p>
-          <h1 id="hero-title"><span class="mask-line" style="--i:0"><span>Hi, I'm Oisín O'Dowd — I build</span></span> <span class="mask-line" style="--i:1"><span class="accent">retrieval-augmented web apps,</span></span> <span class="mask-line" style="--i:2"><span class="accent">offline-first PWAs and computer-vision tools</span></span><span class="mask-line" style="--i:3"><span>.</span></span></h1>
+          <p class="status-pill"><span class="status-dot" aria-hidden="true"></span>UL Immersive Software Engineering · Careers Lab Portfolio</p>
+          <h1 id="hero-title">
+            <span class="mask-line" style="--i:0"><span>Hi, I'm Oisín O'Dowd —</span></span>
+            <span class="mask-line" style="--i:1"><span>I build <span class="hero-accent">retrieval-augmented web apps,</span></span></span>
+            <span class="mask-line" style="--i:2"><span>offline-first PWAs &amp; computer-vision tools.</span></span>
+          </h1>
           <p class="lede">
-            <!-- TODO: positioning statement, 1–2 sentences. Who you are + what problems you care about + what you're seeking. Example: "2nd-year Immersive Software Engineering student interested in developer tooling and applied AI. Seeking a residency where I can ship real features with a supportive team." -->
-First-year Immersive Software Engineering student at the University of Limerick working end to end — schema design, API, interface, tests and deployment. Seeking a software engineering placement where I can ship real features with a supportive team.
+            First-year Immersive Software Engineering student at the University of Limerick working end to end — schema design, API, interface, tests and deployment. Seeking a software engineering placement where I can ship real features with a supportive team.
           </p>
           <ul class="hero-meta">
-            <!-- TODO: fill these in -->
-            <li><strong>Stack:</strong> Python · TypeScript · React / Next.js · PostgreSQL + pgvector · Docker · AWS</li>
-            <li><strong>Interests:</strong> applied AI / RAG, offline-first apps, computer vision, DevEx</li>
-            <li><strong>Seeking:</strong> Software engineering placement (ISE residency track)</li>
+            <li><strong>Stack</strong><span>Python · TypeScript · React / Next.js · PostgreSQL + pgvector · Docker · AWS</span></li>
+            <li><strong>Interests</strong><span>Applied AI / RAG, offline-first apps, computer vision, DevEx</span></li>
+            <li><strong>Seeking</strong><span>Software engineering placement (ISE residency track)</span></li>
           </ul>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#about">Read my story</a>
-            <!-- TODO: link your CV pdf, e.g. assets/CV-YourName.pdf -->
-            <a class="btn btn-ghost" href="assets/CV-Oisin-ODowd.html" download>Download CV ⤓</a>
+            <a class="btn btn-primary" href="#about">Read my story ↓</a>
+            <a class="btn btn-ghost" href="assets/CV-Oisin-ODowd.html" target="_blank" rel="noopener">View CV ↗</a>
             <a class="btn btn-linkedin" href="https://www.linkedin.com/in/ois%C3%ADn-o-dowd-33268328a/" target="_blank" rel="noopener">LinkedIn ↗</a>
           </div>
-          <p class="hero-note">📍 Sligo / Limerick, Ireland · ✉️ <a href="mailto:oisinodowd22@gmail.com">oisinodowd22@gmail.com</a> · <a href="https://github.com/oisinodowd">GitHub: oisinodowd</a></p>
+          <p class="hero-note">
+            <span>Sligo / Limerick, Ireland</span>
+            <span>·</span>
+            <a href="mailto:oisinodowd22@gmail.com">oisinodowd22@gmail.com</a>
+            <span>·</span>
+            <a href="https://github.com/oisinodowd" target="_blank" rel="noopener">GitHub: oisinodowd</a>
+          </p>
         </div>
-        <div class="hero-photo">
-          <!-- TODO: replace with a professional headshot (plain background, natural light, 800x1000px). Keep alt descriptive. -->
-          <figure>
-            <img src="assets/headshot.jpg" alt="Professional headshot of Oisín O'Dowd — same photo as LinkedIn profile" width="520" height="640" onerror="this.style.display='none'" />
-            <figcaption>Professional headshot — same photo as LinkedIn profile.</figcaption>
+
+        <aside class="hero-aside">
+          <figure class="portrait-card">
+            <div class="portrait-frame">
+              <img src="assets/headshot.jpg" alt="Professional headshot of Oisín O'Dowd — same photo as LinkedIn profile" width="520" height="520" />
+            </div>
+            <figcaption>
+              <span>Professional headshot — same photo as LinkedIn profile.</span>
+              <span class="mono">1:1</span>
+            </figcaption>
           </figure>
           <dl class="quick-facts">
             <div><dt>Programme</dt><dd>UL Immersive Software Engineering (ISE), 2026–2030</dd></div>
-            <div><dt>Strengths</dt><dd>end-to-end building · reliability · mentoring</dd></div>
+            <div><dt>Strengths</dt><dd>End-to-end building · reliability · mentoring</dd></div>
             <div><dt>Currently</dt><dd>CS4421 · RAG apps · offline-first GAA recorder</dd></div>
           </dl>
-        </div>
+        </aside>
       </div>
     </section>
 
-    <div class="wrap layout">
-      <aside class="toc no-print" aria-label="On this page">
-        <p class="toc-title">On this page</p>
-        <ol>
-          <li><a href="#about">1 · About me <span>20%</span></a></li>
-          <li><a href="#values">2 · Learn more — values <span>10%</span></a></li>
-          <li><a href="#learning-from-others">3 · Learned from others <span>20%</span></a></li>
-          <li><a href="#industry">4 · Profession &amp; industry <span>10%</span></a></li>
-          <li><a href="#beyond">5 · Beyond the classroom <span>15%</span></a></li>
-          <li><a href="#development">6 · Developed this year <span>15%</span></a></li>
-          <li><a href="#future">7 · Where next <span>10%</span></a></li>
-          <li><a href="#resources">Reading list</a></li>
-          <li><a href="#declarations">Declarations</a></li>
-        </ol>
-        <div class="toc-check">
-          <p class="toc-title">Submission checklist</p>
-          <ul id="checklist">
-            <li><label><input type="checkbox" data-check /> LinkedIn link visible (header + About + footer)</label></li>
-            <li><label><input type="checkbox" data-check /> Professional photo added</label></li>
-            <li><label><input type="checkbox" data-check /> ≥4 speakers reflected (§3)</label></li>
-            <li><label><input type="checkbox" data-check /> Career Connect + Tines evidence (§4)</label></li>
-            <li><label><input type="checkbox" data-check /> Library Skills + Assignment Toolkit evidence (§6)</label></li>
-            <li><label><input type="checkbox" data-check /> 3–5 goals + 5–10 resources (§7)</label></li>
-            <li><label><input type="checkbox" data-check /> 1,500–2,000 words total</label></li>
-            <li><label><input type="checkbox" data-check /> AI + plagiarism declarations signed</label></li>
-          </ul>
-          <p class="check-progress"><span id="checkCount">0</span>/8 complete</p>
-        </div>
-      </aside>
+    <!-- ============ 1. ABOUT ME ============ -->
+    <section id="about" class="section" aria-labelledby="about-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker">01 // About Me</p>
+          <h2 id="about-h">About me</h2>
+          <p class="sec-sub">Present yourself as an emerging professional — professional, navigable, unmistakably you.</p>
+        </header>
 
-      <div class="content">
-        <!-- ============ 1. ABOUT ME ============ -->
-        <section id="about" class="card" aria-labelledby="about-h">
-          <header class="sec-head">
-            <p class="sec-kicker">Section 1 · 20% · Target 150–250 words</p>
-            <h2 id="about-h">About me</h2>
-            <p class="sec-sub">Present yourself as an emerging professional — professional, navigable, unmistakably you.</p>
-          </header>
-          <div class="reflect" data-count="150-250">
-            <p>I'm Oisín O'Dowd, a first-year Immersive Software Engineering (ISE) student at the University of Limerick (2026–2030), an integrated BSc/MSc where roughly half the degree is spent in paid industry residencies. I'm from Sligo and I build full-stack software end to end: schema design, API, interface, tests and deployment. Recent work includes Philo, a retrieval-augmented philosophy study and debate platform (Next.js, Postgres + pgvector, OpenAI), and MatchDay-GAA, an offline-first match recorder for Gaelic games (Next.js, Dexie/IndexedDB, Supabase).</p>
-            <p>My core strengths are TypeScript/Python, React/Next.js, PostgreSQL, and shipping with Docker, AWS and GitHub Actions CI. In 6th year I received the Overstock Computer Science award at school. I care about applied AI that refuses to guess, tools that work with no signal on a sideline, and clear, tested code. I thrive in teams with strong code review and real user feedback — my two years as a go-kart operator at Five Star Fun, briefing drivers and running live track sessions, taught me calm, safety-first communication with the public. I am looking for a software engineering placement where I can contribute production code and learn how good teams operate.</p>
+        <div class="about-layout">
+          <div class="about-prose reveal">
+            <div class="reflect" data-count="150-250">
+              <p>I'm Oisín O'Dowd, a first-year Immersive Software Engineering (ISE) student at the University of Limerick (2026–2030), an integrated BSc/MSc where roughly half the degree is spent in paid industry residencies. I'm from Sligo and I build full-stack software end to end: schema design, API, interface, tests and deployment. Recent work includes Philo, a retrieval-augmented philosophy study and debate platform (Next.js, Postgres + pgvector, OpenAI), and MatchDay-GAA, an offline-first match recorder for Gaelic games (Next.js, Dexie/IndexedDB, Supabase).</p>
+              <p>My core strengths are TypeScript/Python, React/Next.js, PostgreSQL, and shipping with Docker, AWS and GitHub Actions CI. In 6th year I received the Overstock Computer Science award at school. I care about applied AI that refuses to guess, tools that work with no signal on a sideline, and clear, tested code. I thrive in teams with strong code review and real user feedback — my two years as a go-kart operator at Five Star Fun, briefing drivers and running live track sessions, taught me calm, safety-first communication with the public. I am looking for a software engineering placement where I can contribute production code and learn how good teams operate.</p>
+            </div>
+            <div class="about-cta-row">
+              <a class="btn btn-linkedin btn-sm" href="https://www.linkedin.com/in/ois%C3%ADn-o-dowd-33268328a/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+              <a class="btn btn-ghost btn-sm" href="assets/CV-Oisin-ODowd.html" target="_blank" rel="noopener">View CV ↗</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/oisinodowd" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
           </div>
-          <div class="grid-2">
-            <div>
+
+          <div class="about-panel">
+            <div class="panel-box reveal" style="--i:1">
               <h3>Key skills</h3>
-              <!-- TODO: group like a recruiter scans. Only list what you could be interviewed on. No % bars. -->
-              <ul class="tags">
-                <li>Languages: Python, TypeScript, JavaScript, Java, C, SQL, Lua</li>
-                <li>Frameworks: Next.js (App Router), React, Astro, Streamlit, Tailwind CSS, OpenCV, MediaPipe, pandas</li>
-                <li>Data &amp; infra: PostgreSQL (Supabase), pgvector, SQLite, IndexedDB (Dexie), Docker, AWS (ECS, CDK, S3, CloudFront), Vercel</li>
-                <li>Practices: Git, GitHub Actions CI, RLS-secured APIs, testing, code review</li>
+              <ul class="stack-list">
+                <li><strong>Languages:</strong> Python, TypeScript, JavaScript, Java, C, SQL, Lua</li>
+                <li><strong>Frameworks:</strong> Next.js (App Router), React, Astro, Streamlit, Tailwind CSS, OpenCV, MediaPipe, pandas</li>
+                <li><strong>Data &amp; infra:</strong> PostgreSQL (Supabase), pgvector, SQLite, IndexedDB (Dexie), Docker, AWS (ECS, CDK, S3, CloudFront), Vercel</li>
+                <li><strong>Practices:</strong> Git, GitHub Actions CI, RLS-secured APIs, testing, code review</li>
               </ul>
             </div>
-            <div>
+
+            <div class="panel-box reveal" style="--i:2">
               <h3>Career interests</h3>
-              <ul>
+              <ul class="interest-list">
                 <li>Applied AI / retrieval-augmented apps (Philo RAG tutor, debate judging)</li>
                 <li>Offline-first / mobile web (MatchDay-GAA sideline recorder, PWA + sync)</li>
                 <li>Computer vision + data (LiftLogic pose tracking, 1RM analytics)</li>
               </ul>
-              <p><a class="btn btn-linkedin btn-sm" href="https://www.linkedin.com/in/ois%C3%ADn-o-dowd-33268328a/" target="_blank" rel="noopener">Connect on LinkedIn ↗ (required)</a></p>
-              <p class="small">CV: <a href="assets/CV-Oisin-ODowd.html">View / download CV</a> · Contact: <a href="mailto:oisinodowd22@gmail.com">oisinodowd22@gmail.com</a> · GitHub: <a href="https://github.com/oisinodowd">github.com/oisinodowd</a></p>
+              <p class="small" style="margin:14px 0 0">
+                Contact: <a href="mailto:oisinodowd22@gmail.com">oisinodowd22@gmail.com</a> · <a href="https://github.com/oisinodowd" target="_blank" rel="noopener">github.com/oisinodowd</a>
+              </p>
             </div>
           </div>
-          <footer class="wordrow"><span class="wordcount" aria-live="polite">0 words</span><span class="target">Target: 150–250</span></footer>
-        </section>
+        </div>
 
-        <!-- ============ 2. LEARN MORE / VALUES ============ -->
-        <section id="values" class="card" aria-labelledby="values-h">
-          <header class="sec-head">
-            <p class="sec-kicker">Section 2 · 10% · Target 250–350 words</p>
-            <h2 id="values-h">Learn more — values, strengths &amp; aspirations</h2>
-            <p class="sec-sub">Communicate your professional identity. Name 3 values, show each one in action.</p>
-          </header>
-          <div class="reflect" data-count="250-350">
-            <p>My strengths are end-to-end ownership, calm reliability under live pressure, and mentoring others in Irish and English. I aspire to become a placement-ready engineer who ships tested, secure, user-centred features — from Postgres migrations and RLS policies to accessible interfaces — and grows through honest code review. Three values guide how I work: curiosity that goes beyond the happy path, reliability when people depend on me, and inclusivity that brings others along.</p>
-          </div>
-          <div class="value-grid reflect" data-count="180-270">
-            <!-- Repeat pattern: Value → why it matters → example → how it shapes teamwork + career alignment -->
-            <article class="value">
+        <p class="builds-heading">Selected Engineering Builds</p>
+        <div class="builds-grid">
+          <a class="build-card reveal" style="--i:0" href="https://github.com/oisinodowd" target="_blank" rel="noopener">
+            <div>
+              <div class="build-top">
+                <span class="build-tag">Applied AI / RAG</span>
+                <span class="build-arrow" aria-hidden="true">↗</span>
+              </div>
+              <h4>Philo</h4>
+              <p>Retrieval-augmented philosophy study and five-persona AI debate platform with pgvector RPC retrieval and confidence gating.</p>
+            </div>
+            <div class="build-stack">Next.js · Postgres + pgvector · OpenAI · Stripe</div>
+          </a>
+
+          <a class="build-card reveal" style="--i:1" href="https://github.com/oisinodowd/MatchDay-GAA" target="_blank" rel="noopener">
+            <div>
+              <div class="build-top">
+                <span class="build-tag">Offline-First PWA</span>
+                <span class="build-arrow" aria-hidden="true">↗</span>
+              </div>
+              <h4>MatchDay-GAA</h4>
+              <p>Sideline Gaelic games match recorder engineered to survive zero mobile signal with IndexedDB persistence and undo.</p>
+            </div>
+            <div class="build-stack">Next.js · Dexie / IndexedDB · Supabase</div>
+          </a>
+
+          <a class="build-card reveal" style="--i:2" href="https://github.com/oisinodowd/LiftLogic" target="_blank" rel="noopener">
+            <div>
+              <div class="build-top">
+                <span class="build-tag">Computer Vision</span>
+                <span class="build-arrow" aria-hidden="true">↗</span>
+              </div>
+              <h4>LiftLogic</h4>
+              <p>Pose-estimation pipeline computing joint angles via arctan2 with confidence filtering and 1RM training analytics.</p>
+            </div>
+            <div class="build-stack">Python · OpenCV · MediaPipe · pandas</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. LEARN MORE / VALUES ============ -->
+    <section id="values" class="section section--alt" aria-labelledby="values-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker">02 // Values &amp; Identity</p>
+          <h2 id="values-h">Learn more — values, strengths &amp; aspirations</h2>
+          <p class="sec-sub">Communicate your professional identity. Name 3 values, show each one in action.</p>
+        </header>
+
+        <div class="values-intro reflect reveal" data-count="250-350">
+          <p>My strengths are end-to-end ownership, calm reliability under live pressure, and mentoring others in Irish and English. I aspire to become a placement-ready engineer who ships tested, secure, user-centred features — from Postgres migrations and RLS policies to accessible interfaces — and grows through honest code review. Three values guide how I work: curiosity that goes beyond the happy path, reliability when people depend on me, and inclusivity that brings others along.</p>
+        </div>
+
+        <div class="value-grid reflect" data-count="180-270">
+          <article class="value-card reveal" style="--i:0" data-num="VALUE 01">
+            <div>
               <h3>1 · Curiosity — verify, don't guess</h3>
               <p>Building Philo taught me to distrust fluent answers: my RAG tutor embeds the question, cosine-matches passages via a pgvector RPC, passes the top eight to GPT-4o-mini with Zod validation — and refuses to answer when retrieval confidence is low. I apply the same habit to debugging: reproduce first, read the migration, check RLS, then fix. CS4421 reinforced this through containerised deploys (S3/CloudFront + ECS via CDK) where logs beat assumptions.</p>
-              <p class="small"><strong>In teamwork:</strong> I ask for the failing case and the query plan before proposing a fix. · <strong>Career link:</strong> essential for applied-AI and data-heavy placements.</p>
-            </article>
-            <article class="value">
+            </div>
+            <p class="value-foot"><strong>In teamwork:</strong> I ask for the failing case and the query plan before proposing a fix. · <strong>Career link:</strong> essential for applied-AI and data-heavy placements.</p>
+          </article>
+
+          <article class="value-card reveal" style="--i:1" data-num="VALUE 02">
+            <div>
               <h3>2 · Reliability — calm when it's live</h3>
               <p>Two years of weekend and holiday shifts as a go-kart operator at Five Star Fun meant briefing drivers, enforcing safety on a live track and keeping sessions on schedule with the public watching. I bring that same steadiness to software: MatchDay-GAA persists match state to IndexedDB via Dexie so a game survives losing signal, with soft delete + undo and a high-contrast rain mode for real sidelines.</p>
-              <p class="small"><strong>In teamwork:</strong> I do the unglamorous work — migrations, tests, runbooks — and show up for shifts. · <strong>Career link:</strong> what residency teams need from a junior: safe hands.</p>
-            </article>
-            <article class="value">
+            </div>
+            <p class="value-foot"><strong>In teamwork:</strong> I do the unglamorous work — migrations, tests, runbooks — and show up for shifts. · <strong>Career link:</strong> what residency teams need from a junior: safe hands.</p>
+          </article>
+
+          <article class="value-card reveal" style="--i:2" data-num="VALUE 03">
+            <div>
               <h3>3 · Inclusivity — bring others along (Gaeilge + English)</h3>
               <p>As a Gaeltacht Cinnire I supervised and mentored students on an Irish-language immersion course, and school chess (second board on an All-Ireland-finalist team) taught me to prepare openings so the whole team scores. I build the same way: StudyFlow's spaced-repetition planner and CAO calculator were designed for classmates facing the Leaving Certificate, with clear states and localStorage persistence so nobody needs an account to benefit.</p>
-              <p class="small"><strong>In teamwork:</strong> I document, pair, and write accessible UI. · <strong>Career link:</strong> I want to build tools teammates and users of all backgrounds can trust.</p>
-            </article>
-          </div>
-          <footer class="wordrow"><span class="wordcount" aria-live="polite">0 words</span><span class="target">Target: 250–350</span></footer>
-        </section>
+            </div>
+            <p class="value-foot"><strong>In teamwork:</strong> I document, pair, and write accessible UI. · <strong>Career link:</strong> I want to build tools teammates and users of all backgrounds can trust.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <!-- ============ 3. WHAT I LEARNED FROM OTHERS ============ -->
-        <section id="learning-from-others" class="card" aria-labelledby="learned-h">
-          <header class="sec-head">
-            <p class="sec-kicker">Section 3 · 20% · Target 450–600 words (~150–200 each × 3–4 reflections)</p>
-            <h2 id="learned-h">What I learned from others</h2>
-            <p class="sec-sub">At least <strong>four</strong> guest speakers / industry talks / employer events. Don't describe — reflect: key message → what surprised you → what challenged you → how it changes your decisions.</p>
-          </header>
-          <div class="speaker-grid">
-            <!-- TODO: duplicate this article for each speaker (min 4). Good candidates from schedule: John Hill (Whop), Eoin O'Brien, Roisin Lyons, Birgit Penzenstadler, Philip Clarke, John Savage, Mark Burkley, student residency talks (Skye/Óran/Cian etc.). -->
-            <article class="speaker">
+    <!-- ============ 3. WHAT I LEARNED FROM OTHERS ============ -->
+    <section id="learning-from-others" class="section" aria-labelledby="learned-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker">03 // Industry Learning</p>
+          <h2 id="learned-h">What I learned from others</h2>
+          <p class="sec-sub">Four guest speakers and residency panels — distilled into key messages, surprises, mindset shifts, and concrete engineering decisions.</p>
+        </header>
+
+        <div class="talks-timeline">
+          <article class="talk-card reveal">
+            <div class="talk-head">
               <h3>Talk 1 · Brian Flynn (Shannonside Capital) — Sustainable competitive advantage: Zooplus case study</h3>
-              <p class="meta">Nov 2026 · Type: external speaker · Slides: <em>SC ISE talk — Sustainable competitive advantage case study — Zooplus</em> (47 slides) · My notes: Thiel industry-choice quote</p>
-              <div class="reflect" data-count="100-200">
-                <p><strong>Key message:</strong> Long-run profit comes from barriers to entry, not branding or being first — demand barriers (switching cost, search cost, habit) and supply barriers (low-cost access, scale, patents). His Peter Thiel framing stuck: make your business hard to copy — don't open a restaurant — and "if you are planning a startup, choose your industry wisely," since competition reverts most returns to the mean.</p>
-                <p><strong>Surprised me:</strong> Zooplus grew sales yearly 2004–2018 yet earnings hovered near zero, with logistics near 20% of sales, new accounts costing €19 and 96% retention. Profit hinged on small levers: own-brand margin (35% vs 25%), shorter final-leg delivery, and CAC falling as the base matured.</p>
-                <p><strong>Challenged my thinking:</strong> The myth-busting — brand, first-mover (VisiCalc→Excel, Myspace→Facebook), purchasing power (Walmart vs Target) — broke my assumption that good product or speed wins. The strategy table (exploit habit, overcapacity for scale, exit with no moat) felt brutally practical.</p>
-                <p><strong>Future influence:</strong> Before the talk I connected with Brian on LinkedIn, which helped me prepare and follow up with a thoughtful question afterwards. I now ask where the moat is before I build. Shannonside's residency (AI-assisted research, remote-first, testing/logging) showed software deepening a real barrier, and I added <em>Competition Demystified</em> and <em>Zero to One</em> ch. 3 to my reading list.</p>
+              <div class="meta-strip">
+                <span>Nov 2026 · Type: external speaker · Slides: <em>SC ISE talk — Sustainable competitive advantage case study — Zooplus</em> (47 slides) · My notes: Thiel industry-choice quote</span>
               </div>
-              <div class="fig-row">
+            </div>
+            <div class="reflect reflection-quad" data-count="100-200">
+              <p><strong>Key message:</strong> Long-run profit comes from barriers to entry, not branding or being first — demand barriers (switching cost, search cost, habit) and supply barriers (low-cost access, scale, patents). His Peter Thiel framing stuck: make your business hard to copy — don't open a restaurant — and "if you are planning a startup, choose your industry wisely," since competition reverts most returns to the mean.</p>
+              <p><strong>Surprised me:</strong> Zooplus grew sales yearly 2004–2018 yet earnings hovered near zero, with logistics near 20% of sales, new accounts costing €19 and 96% retention. Profit hinged on small levers: own-brand margin (35% vs 25%), shorter final-leg delivery, and CAC falling as the base matured.</p>
+              <p><strong>Challenged my thinking:</strong> The myth-busting — brand, first-mover (VisiCalc→Excel, Myspace→Facebook), purchasing power (Walmart vs Target) — broke my assumption that good product or speed wins. The strategy table (exploit habit, overcapacity for scale, exit with no moat) felt brutally practical.</p>
+              <p><strong>Future influence:</strong> Before the talk I connected with Brian on LinkedIn, which helped me prepare and follow up with a thoughtful question afterwards. I now ask where the moat is before I build. Shannonside's residency (AI-assisted research, remote-first, testing/logging) showed software deepening a real barrier, and I added <em>Competition Demystified</em> and <em>Zero to One</em> ch. 3 to my reading list.</p>
+            </div>
+            <div class="evidence-strip">
               <figure>
                 <img src="assets/evidence-talk-1.jpg" alt="Picture of lecture projection showing Shannonside Capital slide: Sustainable competitive advantage in technology — Zooplus case study, by Brian Flynn" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
                 <figcaption>Picture from the talk — Shannonside Capital title slide “Sustainable competitive advantage in technology: Zooplus case study” (Brian Flynn). Full deck: <em>SC ISE talk — Sustainable competitive advantage case study — Zooplus</em> (47 slides).</figcaption>
@@ -221,264 +264,476 @@ First-year Immersive Software Engineering student at the University of Limerick 
                 <img src="assets/evidence-talk-1b.jpg" alt="Picture of Brian Flynn presenting the Shannonside Capital ISE guest talk, Dec 2026" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
                 <figcaption>Picture from the same talk — Brian Flynn presenting the Shannonside Capital ISE guest talk (matches his LinkedIn profile).</figcaption>
               </figure>
-              </div>
-            </article>
-            <article class="speaker">
+            </div>
+          </article>
+
+          <article class="talk-card reveal">
+            <div class="talk-head">
               <h3>Talk 2 · John Hill (Whop) — Entrepreneurship and the Whopathon pitch</h3>
-              <p class="meta">Tue 3 Nov 2026 · Type: external speaker · Whopathon / hands-on hackathon, UL ISE · Profile: <a href="https://www.linkedin.com/in/msuaajohn/" target="_blank" rel="noopener">John Hill on LinkedIn</a></p>
-              <div class="reflect" data-count="100-200">
-                <p><strong>Key message:</strong> Entrepreneurship is a learnable skill, not a personality trait: find a real need, ship a small offer, and build the network before you need it. Hill's own path — Michigan State journalism and alumni careers, then LinkedIn higher-education evangelist, then Techstars network leadership, now VP of Story at Whop — backed his point that relationships and distribution compound. Whop's student pitch followed the same logic: earn online income by launching something small and learning from real users.</p>
-                <p><strong>Surprised me:</strong> How unglamorous his method was: map the people who can change the idea's future, do small outreach actions every weekday, and test willingness to pay early instead of polishing a brand or waiting for funding.</p>
-                <p><strong>Challenged my thinking:</strong> We were allowed to pitch ideas to him, so I pitched my gym-equipment sourcing business — sourcing reliable new/second-hand gym equipment for lifters and small gyms. His pushback moved me off the website idea and onto the business: who exactly pays, why they would trust me over a random seller, landed cost after collection, transport and refurbishment, and how I win the first ten customers without paid ads.</p>
-                <p><strong>Future influence:</strong> I am treating the idea as a validation sprint: talk to buyers and gym owners, price three example bundles fully delivered, and only then build. For residencies, it made me value teams where engineers speak to users and measure outcomes, not only ship tickets.</p>
+              <div class="meta-strip">
+                <span>Tue 3 Nov 2026 · Type: external speaker · Whopathon / hands-on hackathon, UL ISE · Profile: <a href="https://www.linkedin.com/in/msuaajohn/" target="_blank" rel="noopener">John Hill on LinkedIn</a></span>
               </div>
+            </div>
+            <div class="reflect reflection-quad" data-count="100-200">
+              <p><strong>Key message:</strong> Entrepreneurship is a learnable skill, not a personality trait: find a real need, ship a small offer, and build the network before you need it. Hill's own path — Michigan State journalism and alumni careers, then LinkedIn higher-education evangelist, then Techstars network leadership, now VP of Story at Whop — backed his point that relationships and distribution compound. Whop's student pitch followed the same logic: earn online income by launching something small and learning from real users.</p>
+              <p><strong>Surprised me:</strong> How unglamorous his method was: map the people who can change the idea's future, do small outreach actions every weekday, and test willingness to pay early instead of polishing a brand or waiting for funding.</p>
+              <p><strong>Challenged my thinking:</strong> We were allowed to pitch ideas to him, so I pitched my gym-equipment sourcing business — sourcing reliable new/second-hand gym equipment for lifters and small gyms. His pushback moved me off the website idea and onto the business: who exactly pays, why they would trust me over a random seller, landed cost after collection, transport and refurbishment, and how I win the first ten customers without paid ads.</p>
+              <p><strong>Future influence:</strong> I am treating the idea as a validation sprint: talk to buyers and gym owners, price three example bundles fully delivered, and only then build. For residencies, it made me value teams where engineers speak to users and measure outcomes, not only ship tickets.</p>
+            </div>
+            <div class="evidence-strip evidence-strip--single">
               <figure>
                 <img src="assets/evidence-john-hill-whopathon.jpg" alt="ISE Whopathon group photo — student holding Whop 'Building cool sh*t with my friends (whop.com)' hoodie" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
                 <figcaption>Evidence: Whopathon group photo from John Hill's 3 Nov 2026 session (reposted via LinkedIn) — Whop hoodie and cohort in the challenge room.</figcaption>
               </figure>
-            </article>
-            <article class="speaker">
+            </div>
+          </article>
+
+          <article class="talk-card reveal">
+            <div class="talk-head">
               <h3>Talk 3 · Dr Birgit Penzenstadler — research, sustainability and resilient engineers</h3>
-              <p class="meta">Wed 18 Nov 2026 · Type: staff speaker · Academic research and sustainability as a career · Profiles: <a href="https://www.linkedin.com/in/birgit-penzenstadler/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://software-engineering.ie/team" target="_blank" rel="noopener">ISE team</a> · <a href="https://www.chalmers.se/en/persons/birgitp/" target="_blank" rel="noopener">Chalmers profile</a></p>
-              <div class="reflect" data-count="100-200">
-                <p><strong>Key message:</strong> Software engineers shape sustainability through requirements, not only code efficiency. Her Sustainability Awareness Framework (SusAF) asks teams to map a system's possible effects across five dimensions — environmental, individual, social, economic and technical — before building. She pairs this with resilience research: presence, sleep, creativity and wellbeing practices that help engineers sustain demanding computer work. Her LinkedIn and Chalmers profiles list Associate Professor work at Chalmers with an adjunct role at LUT, while UL lists her as Associate Professor in CSIS and ISE names her as faculty; her path runs from TU Munich research and teaching through a UC Irvine postdoc and CSU Long Beach to Sweden, Finland and UL.</p>
-                <p><strong>Surprised me:</strong> The range: artifact-based requirements engineering and sustainability goal modelling on one side, yoga, breathwork and Rise 2 Flow resilience research on the other — plus journal leadership including the ACM TOSEM sustainability section.</p>
-                <p><strong>Challenged my thinking:</strong> I had reduced sustainability to energy-efficient code. She widened it to human and social costs too, and challenged the research-versus-industry split: frameworks, teaching and editorial work can move practice.</p>
-                <p><strong>Future influence:</strong> I will add SusAF-style questions to my builds — for example, offline-first behaviour and battery/data use in MatchDay-GAA, and retrieval/LLM-call discipline in Philo — and protect sleep and focus as engineering inputs. She also made a research-adjacent residency path feel concrete rather than abstract.</p>
+              <div class="meta-strip">
+                <span>Wed 18 Nov 2026 · Type: staff speaker · Academic research and sustainability as a career · Profiles: <a href="https://www.linkedin.com/in/birgit-penzenstadler/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://software-engineering.ie/team" target="_blank" rel="noopener">ISE team</a> · <a href="https://www.chalmers.se/en/persons/birgitp/" target="_blank" rel="noopener">Chalmers profile</a></span>
               </div>
+            </div>
+            <div class="reflect reflection-quad" data-count="100-200">
+              <p><strong>Key message:</strong> Software engineers shape sustainability through requirements, not only code efficiency. Her Sustainability Awareness Framework (SusAF) asks teams to map a system's possible effects across five dimensions — environmental, individual, social, economic and technical — before building. She pairs this with resilience research: presence, sleep, creativity and wellbeing practices that help engineers sustain demanding computer work. Her LinkedIn and Chalmers profiles list Associate Professor work at Chalmers with an adjunct role at LUT, while UL lists her as Associate Professor in CSIS and ISE names her as faculty; her path runs from TU Munich research and teaching through a UC Irvine postdoc and CSU Long Beach to Sweden, Finland and UL.</p>
+              <p><strong>Surprised me:</strong> The range: artifact-based requirements engineering and sustainability goal modelling on one side, yoga, breathwork and Rise 2 Flow resilience research on the other — plus journal leadership including the ACM TOSEM sustainability section.</p>
+              <p><strong>Challenged my thinking:</strong> I had reduced sustainability to energy-efficient code. She widened it to human and social costs too, and challenged the research-versus-industry split: frameworks, teaching and editorial work can move practice.</p>
+              <p><strong>Future influence:</strong> I will add SusAF-style questions to my builds — for example, offline-first behaviour and battery/data use in MatchDay-GAA, and retrieval/LLM-call discipline in Philo — and protect sleep and focus as engineering inputs. She also made a research-adjacent residency path feel concrete rather than abstract.</p>
+            </div>
+            <div class="evidence-strip evidence-strip--single">
               <figure>
                 <img src="assets/evidence-talk-3.jpg" alt="Picture of Dr Birgit Penzenstadler presenting 18 Nov 2026 — slide listing sustainability research, resilience, wellbeing and Reviewer 2 quote" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
                 <figcaption>Picture from the 18 Nov 2026 talk — Penzenstadler on sustainability research, resilience/yoga/breathwork and wellbeing, with the “Reviewer 2” quote on academic resilience. Matches her LinkedIn/Chalmers research profile.</figcaption>
               </figure>
-            </article>
-            <article class="speaker">
+            </div>
+          </article>
+
+          <article class="talk-card reveal">
+            <div class="talk-head">
               <h3>Talk 4 · Emer O'Connor &amp; Skye Fitzpatrick — residency talks: Stripe/AWS and Intercom/Protex</h3>
-              <p class="meta">Wed 4 Nov 2026 · Type: student speakers · Residency talks · Profiles: <a href="https://www.linkedin.com/in/emeroconnor333/" target="_blank" rel="noopener">Emer O'Connor on LinkedIn</a> · <a href="https://www.linkedin.com/in/skyefitzpatrick/" target="_blank" rel="noopener">Skye Fitzpatrick on LinkedIn</a></p>
-              <div class="reflect" data-count="100-200">
-                <p><strong>Key message:</strong> Informal session with no slides — just the two students talking. Residencies reward engineers who can operate inside real codebases, not just solve isolated problems. Emer — ISE third year, AWS intern on the RDS Console frontend before joining Stripe full-stack on the Compliance Experience team in Dublin — walked us through Stripe's interview loop, while Skye — ISE third year, Intercom across infrastructure platform and frontend web teams before Protex AI — contrasted large-company and startup residencies.</p>
-                <p><strong>Surprised me:</strong> How practical the Stripe process sounded: a recruiter screen, a multi-part HackerRank assessment, a live technical screen, then a virtual onsite built like a working day — practical coding, fixing bugs in an unfamiliar repo, and integrating against APIs, plus a hiring-manager conversation. Interesting because it tests job skills (reading docs, handling failure cases, writing readable code under time pressure) rather than puzzle patterns.</p>
-                <p><strong>Challenged my thinking:</strong> I had assumed interviews mostly rank algorithms speed. Their talks reframed preparation: finish multi-part problems cleanly, narrate debugging, and show you can land in someone else's codebase.</p>
-                <p><strong>Future influence:</strong> I added integration-style practice to my HackerRank routine — build against docs, parse payloads, handle errors — and I will treat residency applications as matching exercises: big-company depth versus startup breadth, with evidence from shipped projects either way.</p>
+              <div class="meta-strip">
+                <span>Wed 4 Nov 2026 · Type: student speakers · Residency talks · Profiles: <a href="https://www.linkedin.com/in/emeroconnor333/" target="_blank" rel="noopener">Emer O'Connor on LinkedIn</a> · <a href="https://www.linkedin.com/in/skyefitzpatrick/" target="_blank" rel="noopener">Skye Fitzpatrick on LinkedIn</a></span>
               </div>
+            </div>
+            <div class="reflect reflection-quad" data-count="100-200">
+              <p><strong>Key message:</strong> Informal session with no slides — just the two students talking. Residencies reward engineers who can operate inside real codebases, not just solve isolated problems. Emer — ISE third year, AWS intern on the RDS Console frontend before joining Stripe full-stack on the Compliance Experience team in Dublin — walked us through Stripe's interview loop, while Skye — ISE third year, Intercom across infrastructure platform and frontend web teams before Protex AI — contrasted large-company and startup residencies.</p>
+              <p><strong>Surprised me:</strong> How practical the Stripe process sounded: a recruiter screen, a multi-part HackerRank assessment, a live technical screen, then a virtual onsite built like a working day — practical coding, fixing bugs in an unfamiliar repo, and integrating against APIs, plus a hiring-manager conversation. Interesting because it tests job skills (reading docs, handling failure cases, writing readable code under time pressure) rather than puzzle patterns.</p>
+              <p><strong>Challenged my thinking:</strong> I had assumed interviews mostly rank algorithms speed. Their talks reframed preparation: finish multi-part problems cleanly, narrate debugging, and show you can land in someone else's codebase.</p>
+              <p><strong>Future influence:</strong> I added integration-style practice to my HackerRank routine — build against docs, parse payloads, handle errors — and I will treat residency applications as matching exercises: big-company depth versus startup breadth, with evidence from shipped projects either way.</p>
+            </div>
+            <div class="evidence-strip evidence-strip--single">
               <figure>
                 <img src="assets/evidence-talk-4.jpg" alt="Picture of Emer O'Connor and Skye Fitzpatrick giving their informal residency talks to ISE, 4 Nov 2026 — seated at the front with no slides" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
                 <figcaption>Picture from the residency talks — Emer O'Connor and Skye Fitzpatrick speaking informally at the front of the room, 4 Nov 2026. No slides — just the two students talking through Stripe/AWS and Intercom/Protex.</figcaption>
               </figure>
-            </article>
-          </div>
-          <p class="tip">One honest sentence about what you'd do differently as an engineer earns credibility — each talk links to a residency type worth pursuing, and why.</p>
-          <footer class="wordrow"><span class="wordcount" aria-live="polite">0 words</span><span class="target">Target: 450–600 across talks</span></footer>
-        </section>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <!-- ============ 4. PROFESSIONAL & INDUSTRY ============ -->
-        <section id="industry" class="card" aria-labelledby="industry-h">
-          <header class="sec-head">
-            <p class="sec-kicker">Section 4 · 10% · Target 200–300 words</p>
-            <h2 id="industry-h">Profession &amp; industry — Career Connect</h2>
-            <p class="sec-sub">Expectations → what you learned about employers &amp; residencies → standout conversations → actions you'll take.</p>
-          </header>
-          <div class="reflect" data-count="200-300">
+    <!-- ============ 4. PROFESSIONAL & INDUSTRY ============ -->
+    <section id="industry" class="section section--alt" aria-labelledby="industry-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker">04 // Profession &amp; Industry</p>
+          <h2 id="industry-h">Profession &amp; industry — Career Connect</h2>
+          <p class="sec-sub">Expectations → what you learned about employers &amp; residencies → standout conversations → actions you'll take.</p>
+        </header>
+
+        <div class="industry-layout">
+          <div class="reflect reflection-quad reveal" data-count="200-300">
             <p><strong>Expectations before:</strong> I expected the Tines Career Connect day (2 Dec) to be talks and CV-swapping. I set two goals instead: understand what a product company like <a href="https://tines.com/" target="_blank" rel="noopener">Tines</a> actually values in junior builders, and see how student teams scope and demo working software under a one-day deadline. The briefs were community briefs — including a food bank system.</p>
             <p><strong>What I learned (employers &amp; residencies):</strong> Tines — co-headquartered in Dublin and Boston, founded 2018 by Eoin Hinchy and Thomas Kinsella, a workflow-automation company grown into an AI orchestration platform (unicorn after its 2025 $125M Series C) — runs on “let builders build”: small teams shipping tools customers like Intercom, Canva and Databricks use daily. The judging matched that story. The Most Innovative award went to a food-bank site that scoped a real need — “What's on at the food bank”, with upcoming events for food parcels and household support — and demoed working software on a live URL rather than slides. It was the same bar as the residency talks: operate inside real code and explain your trade-offs.</p>
             <p><strong>Conversation that stood out:</strong> The “Tines story” session — how it started, and where we're going — traced the path from security-team automation to over a billion automated actions a week. It reframed scale for me: the moat comes from builders staying close to users, which echoed the Shannonside Capital talk on barriers to entry.</p>
             <p><strong>Actions I'll take:</strong> Follow up with the Tines engineers on LinkedIn with one specific question each; rebuild one food-bank-style flow on the Tines free tier to learn webhooks and automation properly; and carry the demo discipline — live URL, narrated trade-offs, real user need — into every residency application.</p>
           </div>
-          <h3>Tines Career Connect — hack day gallery</h3>
-          <p class="small">Six photos from the Tines × ISE Innovation Challenge at Career Connect (Dec 2026): a food-bank build, the award, and the company session. All 46 originals remain in <code>../Tines Hack Day Photos/</code>.</p>
-          <div class="gallery" role="list">
-            <figure role="listitem"><img src="assets/tines-team-award.jpeg" alt="My team holding the Most Innovative certificate at the Tines × ISE Innovation Challenge" loading="lazy" /><figcaption><strong>Most Innovative award.</strong> My team receiving the “Most innovative” certificate at the Tines × ISE Innovation Challenge.</figcaption></figure>
-            <figure role="listitem"><img src="assets/tines-team-2.jpeg" alt="My team posing with the Most Innovative certificate" loading="lazy" /><figcaption>My team posing with the “Most innovative” certificate, minutes after judging.</figcaption></figure>
-            <figure role="listitem"><img src="assets/tines-hack-3.jpeg" alt="Team demoing the food bank website showing upcoming events on a projector" loading="lazy" /><figcaption><strong>Food bank system demo.</strong> A rival team's “What's on at the food bank” site: upcoming events for food parcels, support offers and local households, presented live from a deployed demo URL at the whiteboard. (Not our team's demo — ours wasn't photographed.)</figcaption></figure>
-            <figure role="listitem"><img src="assets/tines-hack-4.jpeg" alt="Full lecture hall of students with laptops briefed over video link at the hack day" loading="lazy" /><figcaption>The challenge room: the full cohort at tables with laptops, briefed over video link before building started.</figcaption></figure>
-            <figure role="listitem"><img src="assets/tines-hack-5.jpeg" alt="Fellow team's VolunteerHub charity demo signup shown on a projector" loading="lazy" /><figcaption>Another build from the same community brief — “VolunteerHub”, a charity-hub demo signup — showing how several teams tackled volunteering and charity tooling.</figcaption></figure>
-            <figure role="listitem"><img src="assets/tines-hack-6.jpeg" alt="Tines company talk titled The Tines story presented to ISE students" loading="lazy" /><figcaption>The Tines story session — “How it started, and where we're going” — the company talk that framed the ISE Innovation Challenge.</figcaption></figure>
-          </div>
-          <footer class="wordrow"><span class="wordcount" aria-live="polite">0 words</span><span class="target">Target: 200–300</span></footer>
-        </section>
 
-        <!-- ============ 5. BEYOND THE CLASSROOM ============ -->
-        <section id="beyond" class="card" aria-labelledby="beyond-h">
-          <header class="sec-head">
-            <p class="sec-kicker">Section 5 · 15% · Target 250–350 words</p>
-            <h2 id="beyond-h">Beyond the classroom</h2>
-            <p class="sec-sub">Active citizenship. For each activity: your contribution → impact on others → impact on you → skills gained.</p>
-          </header>
-          <div class="beyond-grid">
-            <!-- TODO: 2–3 activities. Examples: volunteering, peer mentoring, societies, hackathons, leadership, class rep, outreach. -->
-            <article class="beyond-item">
+          <div class="tines-gallery-block reveal" data-gallery>
+            <div class="gallery-header">
+              <div>
+                <h3>Tines Career Connect — hack day gallery</h3>
+                <p class="small" style="margin:0">Six photos from the Tines × ISE Innovation Challenge at Career Connect (Dec 2026): a food-bank build, the award, and the company session. All 46 originals remain in <code>../Tines Hack Day Photos/</code>.</p>
+              </div>
+              <div class="gallery-controls no-print">
+                <button class="btn btn-ghost btn-sm" id="galleryPrev" type="button" aria-label="Previous gallery photo">← Prev</button>
+                <span class="gallery-counter" id="galleryCounter">1 / 6</span>
+                <button class="btn btn-ghost btn-sm" id="galleryNext" type="button" aria-label="Next gallery photo">Next →</button>
+              </div>
+            </div>
+
+            <div class="gallery-stage">
+              <img id="galleryStageImg" src="assets/tines-team-award.jpeg" alt="My team holding the Most Innovative certificate at the Tines × ISE Innovation Challenge" />
+              <div class="gallery-stage-caption" id="galleryStageCaption"><strong>Most Innovative award.</strong> My team receiving the “Most innovative” certificate at the Tines × ISE Innovation Challenge.</div>
+            </div>
+
+            <div class="gallery-thumbs no-print" role="tablist" aria-label="Select hack day photo">
+              <button class="gallery-thumb active" type="button" data-index="0" aria-label="Photo 1: Most Innovative award">
+                <img src="assets/tines-team-award.jpeg" alt="" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-index="1" aria-label="Photo 2: Team posing with certificate">
+                <img src="assets/tines-team-2.jpeg" alt="" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-index="2" aria-label="Photo 3: Food bank system demo">
+                <img src="assets/tines-hack-3.jpeg" alt="" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-index="3" aria-label="Photo 4: Challenge room">
+                <img src="assets/tines-hack-4.jpeg" alt="" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-index="4" aria-label="Photo 5: VolunteerHub demo">
+                <img src="assets/tines-hack-5.jpeg" alt="" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-index="5" aria-label="Photo 6: The Tines story talk">
+                <img src="assets/tines-hack-6.jpeg" alt="" loading="lazy" />
+              </button>
+            </div>
+
+            <!-- Source figures for Print PDF and Lightbox cycling -->
+            <div class="gallery-print-grid" id="galleryData">
+              <figure><img src="assets/tines-team-award.jpeg" alt="My team holding the Most Innovative certificate at the Tines × ISE Innovation Challenge" loading="lazy" /><figcaption><strong>Most Innovative award.</strong> My team receiving the “Most innovative” certificate at the Tines × ISE Innovation Challenge.</figcaption></figure>
+              <figure><img src="assets/tines-team-2.jpeg" alt="My team posing with the Most Innovative certificate" loading="lazy" /><figcaption>My team posing with the “Most innovative” certificate, minutes after judging.</figcaption></figure>
+              <figure><img src="assets/tines-hack-3.jpeg" alt="Team demoing the food bank website showing upcoming events on a projector" loading="lazy" /><figcaption><strong>Food bank system demo.</strong> A rival team's “What's on at the food bank” site: upcoming events for food parcels, support offers and local households, presented live from a deployed demo URL at the whiteboard. (Not our team's demo — ours wasn't photographed.)</figcaption></figure>
+              <figure><img src="assets/tines-hack-4.jpeg" alt="Full lecture hall of students with laptops briefed over video link at the hack day" loading="lazy" /><figcaption>The challenge room: the full cohort at tables with laptops, briefed over video link before building started.</figcaption></figure>
+              <figure><img src="assets/tines-hack-5.jpeg" alt="Fellow team's VolunteerHub charity demo signup shown on a projector" loading="lazy" /><figcaption>Another build from the same community brief — “VolunteerHub”, a charity-hub demo signup — showing how several teams tackled volunteering and charity tooling.</figcaption></figure>
+              <figure><img src="assets/tines-hack-6.jpeg" alt="Tines company talk titled The Tines story presented to ISE students" loading="lazy" /><figcaption>The Tines story session — “How it started, and where we're going” — the company talk that framed the ISE Innovation Challenge.</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. BEYOND THE CLASSROOM ============ -->
+    <section id="beyond" class="section" aria-labelledby="beyond-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker">05 // Active Citizenship</p>
+          <h2 id="beyond-h">Beyond the classroom</h2>
+          <p class="sec-sub">Active citizenship. For each activity: your contribution → impact on others → impact on you → skills gained.</p>
+        </header>
+
+        <div class="beyond-grid">
+          <article class="beyond-card reveal" style="--i:0">
+            <div class="beyond-copy">
+              <span class="proof-pill">92 hrs voluntary · Gold JPII + Papal Cross</span>
               <h3>Mentoring on an Irish-language immersion course — Gaeltacht Cinnire · Gold Pope John Paul II Award + Papal Cross Award</h3>
               <div class="reflect" data-count="80-150">
                 <p><strong>My contribution:</strong> Supervised and mentored students day-to-day on a Gaeltacht immersion course, encouraging consistent Irish, resolving issues early and modelling positive behaviour as a Cinnire. Alongside this I completed the Gold Pope John Paul II Award and the Papal Cross Award (Elphin Diocese) — 92 hours voluntary activity in total: 46 hours community/social charity work and 46 hours parish involvement.</p>
                 <p><strong>Impact on others:</strong> Helped younger students settle in and speak more Irish with confidence, supporting a welcoming, rule-respecting group atmosphere, while the award hours supported parish and community/charity work week by week.</p>
                 <p><strong>Impact on me / skills:</strong> Strengthened pastoral responsibility, bilingual communication (Irish/English) and calm authority — directly transferable to peer mentoring, onboarding teammates and customer-facing engineering roles. The two-stage pathway (Gold 40 hours: 20 + 20 as prerequisite, then Papal Cross 52 hours: 26 + 26) built consistent weekly commitment and record-keeping.</p>
               </div>
-              <figure>
-                <img src="assets/evidence-beyond-1.jpg" alt="Photo of Oisín O'Dowd in Cinnire jumper in the Gaeltacht — Ros a' Mhíl Cúrsa B wall behind" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
-                <figcaption>Photo of me in my Cinnire jumper in the Gaeltacht (Ros a' Mhíl, Cúrsa B) with students — Gaeltacht Cinnire mentoring plus Gold Pope John Paul II and Papal Cross Awards (Elphin Diocese).</figcaption>
-              </figure>
-            </article>
-            <article class="beyond-item">
+            </div>
+            <figure class="img-top">
+              <img src="assets/evidence-beyond-1.jpg" alt="Photo of Oisín O'Dowd in Cinnire jumper in the Gaeltacht — Ros a' Mhíl Cúrsa B wall behind" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
+              <figcaption>Photo of me in my Cinnire jumper in the Gaeltacht (Ros a' Mhíl, Cúrsa B) with students — Gaeltacht Cinnire mentoring plus Gold Pope John Paul II and Papal Cross Awards (Elphin Diocese).</figcaption>
+            </figure>
+          </article>
+
+          <article class="beyond-card reveal" style="--i:1">
+            <div class="beyond-copy">
+              <span class="proof-pill">Limerick City Outreach</span>
               <h3>Feeding people sleeping rough — Limerick city centre</h3>
               <div class="reflect" data-count="80-150">
                 <p><strong>My contribution:</strong> Went out in Limerick city with Pat Gill and two other young people my age to hand out hot tea, coffee, sandwiches and chocolate bars to people sleeping rough. I helped carry and hand out food and drinks and spent time talking with people we met.</p>
                 <p><strong>Impact on others:</strong> People got something warm and filling on a cold night, plus a proper conversation rather than just being passed by. It was a small gesture but it was direct and immediate.</p>
                 <p><strong>Impact on me / skills:</strong> Made me more aware of homelessness in Limerick and more confident approaching strangers with empathy and respect. Strengthened teamwork, initiative and staying calm in unfamiliar situations — the same steadiness I bring to live operations and team projects.</p>
               </div>
-              <figure>
-                <img src="assets/evidence-beyond-2.jpg" alt="Screenshot of messages with Pat Gill arranging the Limerick city food run — tea, coffee, sandwiches and chocolate bars" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
-                <figcaption>Messages with Pat Gill arranging the run — handing out tea, coffee, sandwiches and chocolate bars in Limerick city.</figcaption>
-              </figure>
-            </article>
-            <article class="beyond-item">
+            </div>
+            <figure>
+              <img src="assets/evidence-beyond-2.jpg" alt="Screenshot of messages with Pat Gill arranging the Limerick city food run — tea, coffee, sandwiches and chocolate bars" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
+              <figcaption>Messages with Pat Gill arranging the run — handing out tea, coffee, sandwiches and chocolate bars in Limerick city.</figcaption>
+            </figure>
+          </article>
+
+          <article class="beyond-card reveal" style="--i:2">
+            <div class="beyond-copy">
+              <span class="proof-pill">Elphin Diocesan Pilgrimage</span>
               <h3>Volunteer helper — Elphin diocesan pilgrimage to Lourdes</h3>
               <div class="reflect" data-count="80-150">
                 <p><strong>My contribution:</strong> Help sick and elderly pilgrims from the Elphin diocese in Lourdes get to Mass, see the sights, take part in the baths, and keep them company throughout the day. I wheel pilgrims around in the blue chariots so they have access to everything we do, and spend time talking with them, singing for them, and helping host our party with refreshments and dancing each year.</p>
                 <p><strong>Impact on others:</strong> Gives assisted pilgrims full access to the pilgrimage — liturgies, baths, outings and social time — plus companionship and a lift from the music and party night.</p>
                 <p><strong>Impact on me / skills:</strong> Built patience, responsibility and confidence caring for vulnerable people in a busy team rota — directly transferable to supportive teamwork, clear communication and calm service under pressure.</p>
               </div>
-              <figure>
-                <img src="assets/evidence-beyond-3.jpg" alt="Photo of Oisín in Lourdes with Elphin pilgrimage group — red polo shirts and yellow scarves in front of Dioceses of Achonry and Elphin banner" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
-                <figcaption>Photo of me in Lourdes with the Elphin pilgrimage group — red polo shirts and yellow scarves, Achonry &amp; Elphin banner and 2025 pilgrimage candle behind.</figcaption>
-              </figure>
-            </article>
-          </div>
-          <footer class="wordrow"><span class="wordcount" aria-live="polite">0 words</span><span class="target">Target: 250–350</span></footer>
-        </section>
+            </div>
+            <figure class="img-top">
+              <img src="assets/evidence-beyond-3.jpg" alt="Photo of Oisín in Lourdes with Elphin pilgrimage group — red polo shirts and yellow scarves in front of Dioceses of Achonry and Elphin banner" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
+              <figcaption>Photo of me in Lourdes with the Elphin pilgrimage group — red polo shirts and yellow scarves, Achonry &amp; Elphin banner and 2025 pilgrimage candle behind.</figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <!-- ============ 6. HOW I DEVELOPED ============ -->
-        <section id="development" class="card" aria-labelledby="dev-h">
-          <header class="sec-head">
-            <p class="sec-kicker">Section 6 · 15% · Target 250–350 words</p>
-            <h2 id="dev-h">How I developed this year</h2>
-            <p class="sec-sub">Show professional + academic development. Per activity use: <strong>Situation → Learning → Application → Next step</strong>.</p>
-          </header>
-          <div class="notice" role="note">
-            <strong>Required evidence (must include):</strong>
-            <ul>
-              <li>☑ Library Skills Programme completion — course (7/7 modules) screenshot below</li>
-              <li>☑ Assignment Toolkit completion — quiz 28/28 screenshot below</li>
-            </ul>
+    <!-- ============ 6. HOW I DEVELOPED ============ -->
+    <section id="development" class="section section--alt" aria-labelledby="dev-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker">06 // Professional &amp; Academic Growth</p>
+          <h2 id="dev-h">How I developed this year</h2>
+          <p class="sec-sub">Show professional + academic development. Per activity use: <strong>Situation → Learning → Application → Next step</strong>.</p>
+        </header>
+
+        <div class="credentials-strip reveal">
+          <div class="stat-tile">
+            <span class="stat-value"><span data-countup="7">7</span>/7</span>
+            <span class="stat-label">Library Skills modules completed</span>
           </div>
-          <div class="dev-grid">
-            <article class="dev-item">
-              <h3>✔ Library Skills Programme <span class="badge">required</span></h3>
+          <div class="stat-tile">
+            <span class="stat-value"><span data-countup="28">28</span>/28</span>
+            <span class="stat-label">Assignment Toolkit quiz (100%)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value"><span data-countup="92">92</span> hrs</span>
+            <span class="stat-label">Gold JPII &amp; Papal Cross voluntary</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value"><span data-countup="3">3</span></span>
+            <span class="stat-label">End-to-end shipped builds</span>
+          </div>
+        </div>
+
+        <div class="dev-grid">
+          <article class="dev-card reveal" style="--i:0">
+            <div>
+              <div class="dev-head">
+                <h3>Library Skills Programme</h3>
+                <span class="badge">Verified · 7/7</span>
+              </div>
               <div class="reflect" data-count="60-120">
                 <p><strong>Situation:</strong> I completed the Glucksman Library programme course 2026-27 in Brightspace (11 Dec 2026) to tighten how I plan and start assignments. <strong>Learning:</strong> I worked through all 7 modules — Introduction (8/8), Getting Started (8/8), Identifying Information Sources (6/6), Using Search Tools (13/13), Evaluating Information (11/11), Referencing and Avoiding Plagiarism (8/8), Writing Assignments (13/13) — learning to read the rubric first for how marks split, plan backwards with personal draft deadlines, tell assignment types apart, and start searches with content keywords not instruction words. <strong>Application:</strong> I applied this to this portfolio — checking the §6 must-include evidence rule and drafting each reflection to the word targets. <strong>Next:</strong> keep a semester planner with draft deadlines for CS modules.</p>
               </div>
-              <figure>
-                <img src="assets/evidence-toolkit-course.jpg" alt="Glucksman Library programme course 2026-27 — all 7 modules completed: Introduction 8/8, Getting Started 8/8, Identifying Information Sources 6/6, Using Search Tools 13/13, Evaluating Information 11/11, Referencing 8/8, Writing Assignments 13/13" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
-                <figcaption>Glucksman Library programme course completed 11 Dec 2026 — all 7 modules: Introduction 8/8, Getting Started 8/8, Identifying Sources 6/6, Search Tools 13/13, Evaluating Info 11/11, Referencing 8/8, Writing Assignments 13/13.</figcaption>
-              </figure>
-            </article>
-            <article class="dev-item">
-              <h3>✔ Assignment Toolkit <span class="badge">required</span></h3>
+            </div>
+            <figure>
+              <img src="assets/evidence-toolkit-course.jpg" alt="Glucksman Library programme course 2026-27 — all 7 modules completed: Introduction 8/8, Getting Started 8/8, Identifying Information Sources 6/6, Using Search Tools 13/13, Evaluating Information 11/11, Referencing 8/8, Writing Assignments 13/13" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
+              <figcaption>Glucksman Library programme course completed 11 Dec 2026 — all 7 modules: Introduction 8/8, Getting Started 8/8, Identifying Sources 6/6, Search Tools 13/13, Evaluating Info 11/11, Referencing 8/8, Writing Assignments 13/13.</figcaption>
+            </figure>
+          </article>
+
+          <article class="dev-card reveal" style="--i:1">
+            <div>
+              <div class="dev-head">
+                <h3>Assignment Toolkit</h3>
+                <span class="badge">Verified · 28/28</span>
+              </div>
               <div class="reflect" data-count="60-120">
                 <p><strong>Situation:</strong> I completed the Library Assignment Toolkit Quiz 2026-25 in Brightspace (11 Dec 2026) to check my assignment planning and academic-integrity knowledge. <strong>Learning:</strong> The quiz confirmed reading the rubric first, planning backwards, and referencing correctly to avoid plagiarism. <strong>Application:</strong> I used this directly in this portfolio — matching each section to its word target and evidence rule. <strong>Next:</strong> reuse the same checklist for semester-2 CS assignments.</p>
               </div>
-              <figure>
-                <img src="assets/evidence-toolkit.jpg" alt="Library Assignment Toolkit quiz completion — 28/28, 100%, 11 Dec 2026" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
-                <figcaption>Assignment Toolkit quiz completed 11 Dec 2026 — 28/28 (100%), Attempt 1.</figcaption>
-              </figure>
-            </article>
-            <article class="dev-item">
-              <h3>Shipped projects — Philo, MatchDay-GAA, LiftLogic <span class="badge">evidence</span></h3>
+            </div>
+            <figure>
+              <img src="assets/evidence-toolkit.jpg" alt="Library Assignment Toolkit quiz completion — 28/28, 100%, 11 Dec 2026" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
+              <figcaption>Assignment Toolkit quiz completed 11 Dec 2026 — 28/28 (100%), Attempt 1.</figcaption>
+            </figure>
+          </article>
+
+          <article class="dev-card dev-card--wide reveal" style="--i:2">
+            <div>
+              <div class="dev-head">
+                <h3>Shipped projects — Philo, MatchDay-GAA, LiftLogic</h3>
+                <span class="badge badge--teal">Technical Evidence</span>
+              </div>
               <div class="reflect" data-count="60-120">
                 <p><strong>Situation:</strong> I wanted portfolio-grade proof I can own features end to end. <strong>Learning:</strong> Philo taught me RAG evaluation and Stripe webhook verification; MatchDay-GAA taught me offline-first state (Dexie) and PWA installability; LiftLogic taught me pose-pipeline maths (arctan2 joint angles, 0.5 landmark-confidence cutoff). <strong>Application:</strong> All three are versioned on GitHub with typed, tested code paths. <strong>Next:</strong> add automated tests + CI badges and a live demo link for each.</p>
               </div>
-              <p class="small">GitHub: <a href="https://github.com/oisinodowd/MatchDay-GAA">MatchDay-GAA</a> · <a href="https://github.com/oisinodowd/LiftLogic">LiftLogic</a> · <a href="https://github.com/oisinodowd/study-planner">study-planner</a> · <a href="https://github.com/oisinodowd">all repos</a> · Work: Five Star Fun (2 yrs) + Overstock TY placement (see CV).</p>
-            </article>
-          </div>
-          <footer class="wordrow"><span class="wordcount" aria-live="polite">0 words</span><span class="target">Target: 250–350</span></footer>
-        </section>
+              <div class="dev-links">
+                <a class="repo-chip" href="https://github.com/oisinodowd/MatchDay-GAA" target="_blank" rel="noopener">MatchDay-GAA ↗</a>
+                <a class="repo-chip" href="https://github.com/oisinodowd/LiftLogic" target="_blank" rel="noopener">LiftLogic ↗</a>
+                <a class="repo-chip" href="https://github.com/oisinodowd/study-planner" target="_blank" rel="noopener">study-planner ↗</a>
+                <a class="repo-chip" href="https://github.com/oisinodowd" target="_blank" rel="noopener">All GitHub repos ↗</a>
+              </div>
+              <p class="small" style="margin:12px 0 0">Work experience: Five Star Fun (2 yrs) + Overstock TY placement (<a href="assets/CV-Oisin-ODowd.html" target="_blank" rel="noopener">see CV</a>).</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <!-- ============ 7. WHERE NEXT ============ -->
-        <section id="future" class="card" aria-labelledby="future-h">
-          <header class="sec-head">
-            <p class="sec-kicker">Section 7 · 10% · Target 200–300 words + goals table + 5–10 resources</p>
-            <h2 id="future-h">Where am I going next?</h2>
-            <p class="sec-sub">A 12-month development plan. Realistic, measurable, relevant — with why, actions and dates.</p>
-          </header>
-          <div class="reflect" data-count="200-300">
-            <p><strong>How my identity evolved:</strong> I started as someone who builds demos; through Philo, MatchDay-GAA and CS4421 deploys I now think like an owner — migrations, RLS, offline edge cases, CI and honest failure modes (refusing to answer, declining low-confidence frames).</p>
-            <p><strong>Impression I want employers to have:</strong> Oisín is a reliable first-year who ships tested full-stack features, communicates clearly with users, and learns fast under review — ready for a placement with real responsibility and mentorship.</p>
-            <p><strong>Gaps I'm closing:</strong> automated test coverage across repos, deeper SQL/performance tuning, and structured interview prep (DSA + system-design basics) before residency applications.</p>
-          </div>
-          <h3>Goals — next 12 months (3–5)</h3>
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th scope="col">#</th><th scope="col">Goal (measurable)</th><th scope="col">Why it matters</th><th scope="col">Actions</th><th scope="col">Target date</th></tr></thead>
-              <tbody>
-                <!-- TODO: make goals SMART. Example: "Ship 2 HackerRank mediums/week for 8 weeks to reach X rating by Mar 2027." -->
-                <tr><td>1</td><td>Ship automated tests + CI on 3 GitHub repos (Philo, MatchDay-GAA, LiftLogic)</td><td>Proves placement-ready quality beyond demos</td><td>Add Vitest/pytest suites, GitHub Actions badges, coverage report</td><td>Mar 2027</td></tr>
-                <tr><td>2</td><td>Deploy one live demo with monitoring (Vercel + Supabase) and share URL</td><td>Employers click live links, not READMEs</td><td>Harden env/RLS, add analytics + error tracking, write demo script</td><td>Apr 2027</td></tr>
-                <tr><td>3</td><td>Complete 100 DSA reps + 4 mock interviews</td><td>Close the residency-interview gap</td><td>2 HackerRank mediums/week, NeetCode 150 core, UL careers mock</td><td>Jun 2027</td></tr>
-                <tr><td>4</td><td>Secure and complete first ISE residency application round</td><td>Core ISE milestone</td><td>Tailor CV per role, 2 referrals via LinkedIn/networking, apply weekly</td><td>Aug 2027</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <footer class="wordrow"><span class="wordcount" aria-live="polite">0 words</span><span class="target">Target: 200–300 + table</span></footer>
-        </section>
+    <!-- ============ 7. WHERE NEXT ============ -->
+    <section id="future" class="section" aria-labelledby="future-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker">07 // Development Plan</p>
+          <h2 id="future-h">Where am I going next?</h2>
+          <p class="sec-sub">A 12-month development plan. Realistic, measurable, relevant — with why, actions and dates.</p>
+        </header>
 
-        <!-- ============ READING LIST ============ -->
-        <section id="resources" class="card" aria-labelledby="res-h">
-          <header class="sec-head">
-            <p class="sec-kicker">Part of Section 7 · 5–10 resources · Brief annotations only (not in word count)</p>
-            <h2 id="res-h">Reading &amp; resource list</h2>
-            <p class="sec-sub">Books, podcasts, blogs, newsletters, learning platforms, career resources that will support the goals above.</p>
-          </header>
-          <ol class="resources">
-            <li>Book: <em>Designing Data-Intensive Applications</em> (Kleppmann) — supports Goals 1–2: Postgres, replication and sync reasoning for offline-first apps — <a href="https://dataintensive.net/">link</a></li>
-            <li>Docs: Supabase + pgvector guides — supports Goals 1–2: RLS, migrations and vector search behind Philo — <a href="https://supabase.com/docs">link</a></li>
-            <li>Platform: NeetCode 150 + HackerRank — supports Goal 3: structured DSA interview prep — <a href="https://neetcode.io/">link</a></li>
-            <li>Course: UL Library Skills Programme + Assignment Toolkit — supports all goals: research, citation and academic writing (certificates in §6) — <a href="https://www.ul.ie/library">link</a></li>
-            <li>Newsletter: ByteByteGo — supports Goals 2–3: system-design intuition for residency interviews — <a href="https://blog.bytebytego.com/">link</a></li>
-            <li>Docs: Next.js App Router + React — supports Goals 1–2: production patterns for MatchDay-GAA/Philo — <a href="https://nextjs.org/docs">link</a></li>
-          </ol>
-        </section>
+        <div class="reflect future-pillars reveal" data-count="200-300">
+          <p><strong>How my identity evolved:</strong> I started as someone who builds demos; through Philo, MatchDay-GAA and CS4421 deploys I now think like an owner — migrations, RLS, offline edge cases, CI and honest failure modes (refusing to answer, declining low-confidence frames).</p>
+          <p><strong>Impression I want employers to have:</strong> Oisín is a reliable first-year who ships tested full-stack features, communicates clearly with users, and learns fast under review — ready for a placement with real responsibility and mentorship.</p>
+          <p><strong>Gaps I'm closing:</strong> automated test coverage across repos, deeper SQL/performance tuning, and structured interview prep (DSA + system-design basics) before residency applications.</p>
+        </div>
 
-        <!-- ============ DECLARATIONS ============ -->
-        <section id="declarations" class="card" aria-labelledby="dec-h">
-          <header class="sec-head">
-            <p class="sec-kicker">Required for submission</p>
-            <h2 id="dec-h">Declarations</h2>
-          </header>
-          <div class="decl-grid">
-          <div class="decl-card">
-          <h3>Plagiarism declaration — ISE 2026</h3>
-          <p class="small">I declare this material is entirely my own work and has not been taken from the work of others, save as cited and acknowledged. I understand plagiarism, collusion and copying are grave offences, and that AI use must be declared. This assignment has not been previously submitted for assessment.</p>
-          <p class="decl-sign">Signed: Oisín O'Dowd · ID: [TODO student ID] · Date: [TODO e.g. 10 Dec 2026]</p>
-          </div>
-          <div class="decl-card">
-          <h3>Declaration of generative AI &amp; AI-assisted technologies</h3>
-          <p class="small">AI assistance used for this draft: template scaffolding, proofreading and formatting of CV-supplied facts (projects, skills, experience). All reflections were reviewed and approved by me; speaker reflections, Career Connect notes and certificates are my own work. Full prompts available on request.</p>
-          </div>
-          </div>
-        </section>
+        <h3 class="sub-heading">Goals — next 12 months (3–5)</h3>
+        <div class="table-wrap reveal">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Goal (measurable)</th>
+                <th scope="col">Why it matters</th>
+                <th scope="col">Actions</th>
+                <th scope="col">Target date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Ship automated tests + CI on 3 GitHub repos (Philo, MatchDay-GAA, LiftLogic)</td>
+                <td>Proves placement-ready quality beyond demos</td>
+                <td>Add Vitest/pytest suites, GitHub Actions badges, coverage report</td>
+                <td>Mar 2027</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Deploy one live demo with monitoring (Vercel + Supabase) and share URL</td>
+                <td>Employers click live links, not READMEs</td>
+                <td>Harden env/RLS, add analytics + error tracking, write demo script</td>
+                <td>Apr 2027</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Complete 100 DSA reps + 4 mock interviews</td>
+                <td>Close the residency-interview gap</td>
+                <td>2 HackerRank mediums/week, NeetCode 150 core, UL careers mock</td>
+                <td>Jun 2027</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Secure and complete first ISE residency application round</td>
+                <td>Core ISE milestone</td>
+                <td>Tailor CV per role, 2 referrals via LinkedIn/networking, apply weekly</td>
+                <td>Aug 2027</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
-        <!-- ============ CONTACT ============ -->
-        <section id="contact" class="card contact" aria-labelledby="contact-h">
+    <!-- ============ READING LIST ============ -->
+    <section id="resources" class="section section--alt" aria-labelledby="res-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker">Reading &amp; Resources</p>
+          <h2 id="res-h">Reading &amp; resource list</h2>
+          <p class="sec-sub">Books, podcasts, blogs, newsletters, learning platforms, career resources that will support the goals above.</p>
+        </header>
+
+        <ol class="resources reveal">
+          <li><strong>Book:</strong> <em>Designing Data-Intensive Applications</em> (Kleppmann) — supports Goals 1–2: Postgres, replication and sync reasoning for offline-first apps — <a href="https://dataintensive.net/" target="_blank" rel="noopener">link ↗</a></li>
+          <li><strong>Docs:</strong> Supabase + pgvector guides — supports Goals 1–2: RLS, migrations and vector search behind Philo — <a href="https://supabase.com/docs" target="_blank" rel="noopener">link ↗</a></li>
+          <li><strong>Platform:</strong> NeetCode 150 + HackerRank — supports Goal 3: structured DSA interview prep — <a href="https://neetcode.io/" target="_blank" rel="noopener">link ↗</a></li>
+          <li><strong>Course:</strong> UL Library Skills Programme + Assignment Toolkit — supports all goals: research, citation and academic writing (certificates in §6) — <a href="https://www.ul.ie/library" target="_blank" rel="noopener">link ↗</a></li>
+          <li><strong>Newsletter:</strong> ByteByteGo — supports Goals 2–3: system-design intuition for residency interviews — <a href="https://blog.bytebytego.com/" target="_blank" rel="noopener">link ↗</a></li>
+          <li><strong>Docs:</strong> Next.js App Router + React — supports Goals 1–2: production patterns for MatchDay-GAA/Philo — <a href="https://nextjs.org/docs" target="_blank" rel="noopener">link ↗</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ DECLARATIONS ============ -->
+    <section id="declarations" class="section" aria-labelledby="dec-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker">Academic Integrity</p>
+          <h2 id="dec-h">Declarations</h2>
+        </header>
+
+        <div class="decl-grid">
+          <div class="decl-card reveal" style="--i:0">
+            <h3>Plagiarism declaration — ISE 2026</h3>
+            <p>I declare this material is entirely my own work and has not been taken from the work of others, save as cited and acknowledged. I understand plagiarism, collusion and copying are grave offences, and that AI use must be declared. This assignment has not been previously submitted for assessment.</p>
+            <p class="decl-sign">Signed: Oisín O'Dowd · ID: [TODO student ID] · Date: [TODO e.g. 10 Dec 2026]</p>
+          </div>
+
+          <div class="decl-card reveal" style="--i:1">
+            <h3>Declaration of generative AI &amp; AI-assisted technologies</h3>
+            <p>AI assistance used for this draft: template scaffolding, proofreading and formatting of CV-supplied facts (projects, skills, experience). All reflections were reviewed and approved by me; speaker reflections, Career Connect notes and certificates are my own work. Full prompts available on request.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-h">
+      <div class="wrap">
+        <div class="contact-banner reveal">
           <h2 id="contact-h">Let's talk residencies</h2>
           <p>I'm seeking a software engineering placement where I can learn from a strong review culture and ship user-facing features — RAG, offline-first mobile, or data-driven tools.</p>
-          <p><a class="giant-mail underline-draw" href="mailto:oisinodowd22@gmail.com">oisinodowd22@gmail.com</a></p>
-          <div class="hero-actions">
+          <div class="contact-email-row">
+            <a class="giant-mail" href="mailto:oisinodowd22@gmail.com">oisinodowd22@gmail.com</a>
+            <button class="btn-copy no-print" id="copyEmailBtn" type="button" data-email="oisinodowd22@gmail.com">Copy email</button>
+          </div>
+          <div class="contact-actions">
             <a class="btn btn-ghost" href="mailto:oisinodowd22@gmail.com">Email me</a>
             <a class="btn btn-linkedin" href="https://www.linkedin.com/in/ois%C3%ADn-o-dowd-33268328a/" target="_blank" rel="noopener">LinkedIn ↗</a>
-            <a class="btn btn-ghost" href="https://github.com/oisinodowd" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="https://github.com/oisinodowd" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn-ghost" href="assets/CV-Oisin-ODowd.html" target="_blank" rel="noopener">View CV ↗</a>
           </div>
-        </section>
+        </div>
       </div>
-    </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap foot-grid">
-      <p><strong>Oisín O'Dowd</strong> · Emerging Software Professional · UL ISE<br />
-      <a href="https://www.linkedin.com/in/ois%C3%ADn-o-dowd-33268328a/" target="_blank" rel="noopener">LinkedIn (required link)</a> · <a href="mailto:oisinodowd22@gmail.com">Email</a> · <a href="https://github.com/oisinodowd">GitHub</a></p>
-      <p class="small">Careers Lab Assignment 1 (50%) · Deadline 13 Dec · URL via MS Form + PDF archive to Brightspace.<br />Single-file template: HTML + CSS + vanilla JS. Print stylesheet included for the PDF copy.</p>
+      <div>
+        <strong>Oisín O'Dowd</strong> · Emerging Software Professional · UL Immersive Software Engineering
+        <div class="foot-links" style="margin-top:6px">
+          <a href="https://www.linkedin.com/in/ois%C3%ADn-o-dowd-33268328a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <span>·</span>
+          <a href="mailto:oisinodowd22@gmail.com">oisinodowd22@gmail.com</a>
+          <span>·</span>
+          <a href="https://github.com/oisinodowd" target="_blank" rel="noopener">GitHub</a>
+          <span>·</span>
+          <a href="assets/CV-Oisin-ODowd.html" target="_blank" rel="noopener">CV</a>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+        <span class="small">Sligo / Limerick, Ireland</span>
+        <button class="rubric-trigger no-print" id="rubricOpenBtn" type="button" title="Toggle Rubric & Word Count Drawer (Alt+R)">Rubric check</button>
+      </div>
     </div>
   </footer>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer"><img alt="" /></div>
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Evidence image viewer">
+    <div class="lightbox-frame">
+      <img id="lightboxImg" alt="" />
+    </div>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+    <div class="lightbox-controls">
+      <button class="lightbox-btn" id="lightboxPrev" type="button">← Prev</button>
+      <span class="small" id="lightboxIndex" style="color:#cbd5e1;font-family:var(--font-mono)">1 / 1</span>
+      <button class="lightbox-btn" id="lightboxNext" type="button">Next →</button>
+      <button class="lightbox-btn" id="lightboxClose" type="button">Close (Esc)</button>
+    </div>
+  </div>
+
+  <!-- Hidden-by-Default Rubric & Submission Checklist Drawer (?review=1 or Alt+R) -->
+  <aside class="rubric-drawer no-print" id="rubricDrawer" aria-label="Submission rubric inspector">
+    <div class="rubric-head">
+      <strong>Submission &amp; Rubric Inspector</strong>
+      <button class="btn btn-ghost btn-sm" id="rubricCloseBtn" type="button">Close</button>
+    </div>
+    <div class="rubric-total">
+      <div><strong>Total reflection words:</strong> <span id="totalWords">0</span> <span class="small">(guideline 1,500–2,000)</span></div>
+      <div class="small" id="tickerStatus" style="margin-top:4px"></div>
+    </div>
+    <ul class="rubric-sections" id="rubricSections"></ul>
+    <p class="small" style="margin:0 0 8px;font-weight:700;color:var(--ink)">Submission checklist (<span id="checkCount">0</span>/8)</p>
+    <ul class="rubric-checklist" id="checklist">
+      <li><label><input type="checkbox" data-check /> LinkedIn link visible (header + About + footer)</label></li>
+      <li><label><input type="checkbox" data-check /> Professional photo added</label></li>
+      <li><label><input type="checkbox" data-check /> ≥4 speakers reflected (§3)</label></li>
+      <li><label><input type="checkbox" data-check /> Career Connect + Tines evidence (§4)</label></li>
+      <li><label><input type="checkbox" data-check /> Library Skills + Assignment Toolkit evidence (§6)</label></li>
+      <li><label><input type="checkbox" data-check /> 3–5 goals + 5–10 resources (§7)</label></li>
+      <li><label><input type="checkbox" data-check /> Reflection depth reviewed</label></li>
+      <li><label><input type="checkbox" data-check /> AI + plagiarism declarations signed</label></li>
+    </ul>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
   <script src="script.js"></script>
 </body>
 </html>
