@@ -103,6 +103,13 @@
     navLinks.forEach(function (a) {
       a.classList.toggle("active", a.getAttribute("href") === "#" + current);
     });
+    if (revealNodes && revealNodes.length) {
+      revealNodes.forEach(function (node) {
+        if (!node.classList.contains("in") && node.getBoundingClientRect().top <= window.innerHeight + 120) {
+          node.classList.add("in");
+        }
+      });
+    }
   }
 
   window.addEventListener(
@@ -131,15 +138,16 @@
           }
         });
       },
-      { threshold: 0, rootMargin: "0px 0px -24px 0px" }
+      { threshold: 0, rootMargin: "120px 0px 120px 0px" }
     );
     revealNodes.forEach(function (node) {
-      if (node.getBoundingClientRect().top < window.innerHeight) {
+      if (node.getBoundingClientRect().top <= window.innerHeight + 120) {
         node.classList.add("in");
       } else {
         revealIO.observe(node);
       }
     });
+    window.addEventListener("hashchange", updateScrollState);
   } else {
     revealNodes.forEach(function (node) {
       node.classList.add("in");
