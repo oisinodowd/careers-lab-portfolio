@@ -1,0 +1,8 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Deps (none now, but keeps vercel clean)
+node_modules/
+.vercel/

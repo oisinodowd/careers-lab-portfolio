@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oisín O'Dowd — CV</title>
+<style>
+  @page { size: A4; margin: 11mm 13.5mm 10mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 9pt;
+    line-height: 1.13;
+    color: #1b1b1b;
+    max-width: 182mm;
+    margin: 6mm auto;
+    padding: 0 4mm;
+    -webkit-font-smoothing: antialiased;
+  }
+  header { border-bottom: 1.6pt solid #1b1b1b; padding-bottom: 3pt; margin-bottom: 7pt; }
+  h1 {
+    font-size: 21pt;
+    letter-spacing: 0.6pt;
+    margin: 0 0 2pt;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .contact { font-size: 8.9pt; color: #333; letter-spacing: 0.2pt; }
+  .dot { color: #999; padding: 0 3pt; }
+  h2 {
+    font-size: 8.6pt;
+    text-transform: uppercase;
+    letter-spacing: 1.1pt;
+    font-weight: 700;
+    color: #14532d;
+    margin: 7pt 0 3pt;
+    padding-bottom: 1.5pt;
+    border-bottom: 0.6pt solid #cfd6d0;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 3pt; }
+  .entry { margin-bottom: 3.5pt; page-break-inside: avoid; }
+  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+  .entry-title { font-weight: 700; font-size: 9.8pt; }
+  .entry-meta { font-size: 8.6pt; color: #444; white-space: nowrap; }
+  .tech { font-size: 8.5pt; color: #555; font-style: italic; margin: 0.5pt 0 2pt; }
+  .also { font-size: 8.7pt; color: #555; margin: 4pt 0 2pt; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin-bottom: 1.1pt; }
+  li::marker { color: #14532d; }
+  .skills { margin: 0; padding-left: 12pt; }
+  .label { font-weight: 700; }
+  .compact li { margin-bottom: 1.2pt; }
+  @media screen {
+    body { background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.14); padding: 12mm 14mm; margin: 12mm auto; }
+  }
+  @media print { body { margin: 0; padding: 0; box-shadow: none; max-width: none; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Oisín O'Dowd</h1>
+  <div class="contact">Sligo, Ireland<span class="dot">·</span>089 441 6255<span class="dot">·</span>oisinodowd22@gmail.com<span class="dot">·</span>linkedin.com/in/oisín-o-dowd-33268328a</div>
+</header>
+
+<h2>Profile</h2>
+<p>Immersive Software Engineering student at the University of Limerick, building across retrieval-augmented web apps, offline-first PWAs and computer vision. Works end to end — schema design, API, interface, tests and deployment — and is looking for a software engineering placement.</p>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title">University of Limerick — Immersive Software Engineering (ISE)</span>
+    <span class="entry-meta">Limerick, Ireland<span class="dot">|</span>2026&ndash;2030 (expected)</span>
+  </div>
+  <p class="tech">Integrated BSc/MSc in which roughly half the degree is spent in paid industry residencies. Relevant coursework: CS4421 Problem Solving with Computers.</p>
+</div>
+
+<h2>Technical Skills</h2>
+<ul class="skills compact">
+  <li><span class="label">Languages:</span> Python, TypeScript, JavaScript, Java, C, SQL, Lua</li>
+  <li><span class="label">Frameworks &amp; libraries:</span> Next.js (App Router), React, Astro, Streamlit, Tailwind CSS, OpenCV, MediaPipe, pandas</li>
+  <li><span class="label">Data:</span> PostgreSQL (Supabase), pgvector, SQLite, IndexedDB (Dexie)</li>
+  <li><span class="label">Infrastructure &amp; tooling:</span> Docker, AWS (ECS, CDK, S3, CloudFront), GitHub Actions, Git, Linux, Vercel</li>
+  <li><span class="label">Spoken languages:</span> English, Irish</li>
+</ul>
+
+<h2>Projects</h2>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title">Philo — Retrieval-augmented philosophy study and debate platform</span>
+  </div>
+  <div class="tech">Next.js 15, TypeScript, Supabase/Postgres, pgvector, Tailwind CSS, OpenAI, Stripe, Deepgram</div>
+  <ul>
+    <li>Designed a nine-migration Postgres schema for philosophers → works → chapters → passages, plus annotations, subscriptions and debate matches, with row-level security on every user-owned table.</li>
+    <li>Built the RAG tutor: embed the question, cosine-match passages through a pgvector RPC, pass the top eight to GPT-4o-mini and validate with Zod — refusing to answer when retrieval confidence is low.</li>
+    <li>Added five-persona AI debate judging, Stripe subscription webhooks with signature verification, Deepgram voice-note transcription and an energy system that rate-limits usage.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title">MatchDay-GAA — Offline-first match recorder for Gaelic games</span>
+  </div>
+  <div class="tech">Next.js 16, React 19, TypeScript, Zustand, Dexie, Supabase, Recharts, PWA</div>
+  <ul>
+    <li>Built a phone-first sideline recorder: team sheets, live scoring timeline, player and official management, and post-match reports for club games.</li>
+    <li>Kept it working with no signal — match state persists to IndexedDB through Dexie, the app installs as a PWA via next-pwa, and Supabase handles auth and sync once the phone reconnects.</li>
+    <li>Added drag-to-reorder events with soft delete and undo, plus a high-contrast &ldquo;rain mode&rdquo; for readability outdoors.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title">LiftLogic — Powerlifting analytics and form analysis</span>
+  </div>
+  <div class="tech">Python, Streamlit, SQLite, pandas, NumPy, OpenCV, MediaPipe</div>
+  <ul>
+    <li>Built a Streamlit dashboard that logs sets to SQLite, estimates 1RM with the Epley formula and charts PR and volume trends.</li>
+    <li>Implemented a 5/3/1 program generator that derives working weights from a 90% training max, rounds to the nearest 2.5&nbsp;kg plate and flags AMRAP sets.</li>
+    <li>Wrote the joint-angle maths with arctan2 and a MediaPipe pose pipeline that tracks hip–knee–ankle depth live, declining to score frames below 0.5 landmark confidence.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title">StudyFlow — Leaving Certificate study planner</span>
+  </div>
+  <div class="tech">React 18, TypeScript, Vite, Tailwind CSS, localStorage</div>
+  <ul>
+    <li>Implemented 1/3/7/16/35-day spaced-repetition scheduling, flashcard and active-recall review, interleaved sessions and a Pomodoro timer over a typed client-side store with no backend.</li>
+    <li>Built a CAO points calculator that selects the best six subjects and applies the Higher Level Maths bonus.</li>
+  </ul>
+</div>
+
+<p class="also"><span class="label">Also built</span> <em>a containerised MDX blog with RSS, sitemap and Open Graph metadata, deployed statically to S3/CloudFront and as an ECS container via CDK with GitHub Actions CI (University of Limerick module CS4421).</em></p>
+
+<h2>Experience</h2>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title">Five Star Fun — Go-Kart Operator</span>
+    <span class="entry-meta">Sligo, Ireland<span class="dot">|</span>2 years</span>
+  </div>
+  <ul>
+    <li>Ran track sessions for public and group bookings, briefing drivers and enforcing safety procedures on a live track.</li>
+    <li>Held the role for two years of weekend and holiday shifts while in school, dealing with the public directly and keeping sessions on schedule.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title">Overstock — Transition Year Work Experience</span>
+    <span class="entry-meta">Sligo, Ireland<span class="dot">|</span>2 weeks</span>
+  </div>
+  <ul>
+    <li>Completed a two-week placement in a commercial technology environment, working alongside staff on day-to-day operations.</li>
+  </ul>
+</div>
+
+<h2>Honours &amp; Activities</h2>
+<ul>
+  <li><span class="label">All-Ireland Finalist</span> — second board on the school chess team that reached an All-Ireland final, and an individual All-Ireland finalist in Turbo Javelin.</li>
+  <li><span class="label">Gaeltacht Cinnire</span> — supervised and mentored students on an Irish-language immersion course.</li>
+  <li><span class="label">Papal Cross Award and John Paul II Award</span>, Summerhill College.</li>
+</ul>
+
+</body>
+</html>
