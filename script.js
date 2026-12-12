@@ -9,22 +9,30 @@
   }
 
   // =========================================================================
-  // 1. Theme Switcher (Light Editorial default + Dark Lab Mode)
+  // 1. Theme Switcher (Dark Lab Mode default + Light Editorial toggle)
   // =========================================================================
   var themeBtn = document.getElementById("themeToggle");
   function applyTheme(theme) {
-    if (theme === "dark") {
-      root.setAttribute("data-theme", "dark");
-      if (themeBtn) themeBtn.setAttribute("aria-pressed", "true");
-    } else {
+    if (theme === "light") {
       root.removeAttribute("data-theme");
-      if (themeBtn) themeBtn.setAttribute("aria-pressed", "false");
+      if (themeBtn) {
+        themeBtn.setAttribute("aria-pressed", "false");
+        themeBtn.setAttribute("aria-label", "Toggle dark mode");
+      }
+    } else {
+      root.setAttribute("data-theme", "dark");
+      if (themeBtn) {
+        themeBtn.setAttribute("aria-pressed", "true");
+        themeBtn.setAttribute("aria-label", "Toggle light mode");
+      }
     }
   }
   try {
     var savedTheme = localStorage.getItem("portfolio-theme");
-    if (savedTheme === "dark") applyTheme("dark");
-  } catch (e) {}
+    applyTheme(savedTheme === "light" ? "light" : "dark");
+  } catch (e) {
+    applyTheme("dark");
+  }
 
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
@@ -73,12 +81,17 @@
   var trackedIds = ["about", "values", "learning-from-others", "industry", "beyond", "development", "future"];
   var scrollTicking = false;
 
+  var heroAuroraEl = document.querySelector(".hero-aurora");
+
   function updateScrollState() {
     scrollTicking = false;
     var max = root.scrollHeight - root.clientHeight;
     if (progressEl) {
       var pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
       progressEl.style.width = pct.toFixed(2) + "%";
+    }
+    if (heroAuroraEl && !reduceMotion && window.scrollY < 800) {
+      heroAuroraEl.style.setProperty("--py", (window.scrollY * 0.14).toFixed(1) + "px");
     }
     var current = null;
     for (var i = 0; i < trackedIds.length; i++) {
@@ -173,6 +186,30 @@
       var r = heroEl.getBoundingClientRect();
       heroEl.style.setProperty("--mx", (e.clientX - r.left).toFixed(0) + "px");
       heroEl.style.setProperty("--my", (e.clientY - r.top).toFixed(0) + "px");
+    });
+
+    // Interactive cursor spotlight sheen on cards
+    document.querySelectorAll(".build-card, .value-card, .talk-card, .dev-card, .beyond-card, .stat-tile").forEach(function (card) {
+      card.addEventListener("pointermove", function (e) {
+        var cr = card.getBoundingClientRect();
+        card.style.setProperty("--cx", (e.clientX - cr.left).toFixed(0) + "px");
+        card.style.setProperty("--cy", (e.clientY - cr.top).toFixed(0) + "px");
+      });
+    });
+
+    // Smooth magnetic pull on primary hero & contact CTAs via CSS vars (no :hover clash)
+    document.querySelectorAll(".hero-actions .btn, .contact-actions .btn").forEach(function (btn) {
+      btn.addEventListener("pointermove", function (e) {
+        var br = btn.getBoundingClientRect();
+        var dx = ((e.clientX - br.left) / br.width - 0.5) * 8;
+        var dy = ((e.clientY - br.top) / br.height - 0.5) * 6;
+        btn.style.setProperty("--tx", dx.toFixed(1) + "px");
+        btn.style.setProperty("--ty", dy.toFixed(1) + "px");
+      });
+      btn.addEventListener("pointerleave", function () {
+        btn.style.removeProperty("--tx");
+        btn.style.removeProperty("--ty");
+      });
     });
   }
 
@@ -307,8 +344,17 @@
       galleryIdx = (idx + galleryItems.length) % galleryItems.length;
       var item = galleryItems[galleryIdx];
       if (stageImg) {
-        stageImg.src = item.src;
-        stageImg.alt = item.alt;
+        if (!reduceMotion && stageImg.getAttribute("src") !== item.src) {
+          stageImg.classList.add("switching");
+          setTimeout(function () {
+            stageImg.src = item.src;
+            stageImg.alt = item.alt;
+            stageImg.classList.remove("switching");
+          }, 120);
+        } else {
+          stageImg.src = item.src;
+          stageImg.alt = item.alt;
+        }
       }
       if (stageCap) stageCap.innerHTML = item.captionHTML;
       if (stageCounter) stageCounter.textContent = galleryIdx + 1 + " / " + galleryItems.length;
