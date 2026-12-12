@@ -58,10 +58,11 @@
   <main id="main">
     <!-- ================= HERO / ABOUT ME (20%) — 150-250 words ================= -->
     <section id="top" class="hero wrap" aria-labelledby="hero-title">
+      <canvas id="field-canvas" aria-hidden="true"></canvas>
       <div class="hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">UL Careers Lab · Professional Portfolio · Assignment 1 (50%)</p>
-          <h1 id="hero-title">Hi, I'm Oisín O'Dowd — I build <span class="accent">retrieval-augmented web apps, offline-first PWAs and computer-vision tools</span>.</h1>
+          <h1 id="hero-title"><span class="mask-line" style="--i:0"><span>Hi, I'm Oisín O'Dowd — I build</span></span> <span class="mask-line" style="--i:1"><span class="accent">retrieval-augmented web apps,</span></span> <span class="mask-line" style="--i:2"><span class="accent">offline-first PWAs and computer-vision tools</span></span><span class="mask-line" style="--i:3"><span>.</span></span></h1>
           <p class="lede">
             <!-- TODO: positioning statement, 1–2 sentences. Who you are + what problems you care about + what you're seeking. Example: "2nd-year Immersive Software Engineering student interested in developer tooling and applied AI. Seeking a residency where I can ship real features with a supportive team." -->
 First-year Immersive Software Engineering student at the University of Limerick working end to end — schema design, API, interface, tests and deployment. Seeking a software engineering placement where I can ship real features with a supportive team.
@@ -211,6 +212,7 @@ First-year Immersive Software Engineering student at the University of Limerick 
                 <p><strong>Challenged my thinking:</strong> The myth-busting — brand, first-mover (VisiCalc→Excel, Myspace→Facebook), purchasing power (Walmart vs Target) — broke my assumption that good product or speed wins. The strategy table (exploit habit, overcapacity for scale, exit with no moat) felt brutally practical.</p>
                 <p><strong>Future influence:</strong> Before the talk I connected with Brian on LinkedIn, which helped me prepare and follow up with a thoughtful question afterwards. I now ask where the moat is before I build. Shannonside's residency (AI-assisted research, remote-first, testing/logging) showed software deepening a real barrier, and I added <em>Competition Demystified</em> and <em>Zero to One</em> ch. 3 to my reading list.</p>
               </div>
+              <div class="fig-row">
               <figure>
                 <img src="assets/evidence-talk-1.jpg" alt="Picture of lecture projection showing Shannonside Capital slide: Sustainable competitive advantage in technology — Zooplus case study, by Brian Flynn" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
                 <figcaption>Picture from the talk — Shannonside Capital title slide “Sustainable competitive advantage in technology: Zooplus case study” (Brian Flynn). Full deck: <em>SC ISE talk — Sustainable competitive advantage case study — Zooplus</em> (47 slides).</figcaption>
@@ -219,6 +221,7 @@ First-year Immersive Software Engineering student at the University of Limerick 
                 <img src="assets/evidence-talk-1b.jpg" alt="Picture of Brian Flynn presenting the Shannonside Capital ISE guest talk, Dec 2026" loading="lazy" onerror="this.closest('figure').classList.add('empty')" />
                 <figcaption>Picture from the same talk — Brian Flynn presenting the Shannonside Capital ISE guest talk (matches his LinkedIn profile).</figcaption>
               </figure>
+              </div>
             </article>
             <article class="speaker">
               <h3>Talk 2 · John Hill (Whop) — Entrepreneurship and the Whopathon pitch</h3>
@@ -439,19 +442,26 @@ First-year Immersive Software Engineering student at the University of Limerick 
             <p class="sec-kicker">Required for submission</p>
             <h2 id="dec-h">Declarations</h2>
           </header>
+          <div class="decl-grid">
+          <div class="decl-card">
           <h3>Plagiarism declaration — ISE 2026</h3>
           <p class="small">I declare this material is entirely my own work and has not been taken from the work of others, save as cited and acknowledged. I understand plagiarism, collusion and copying are grave offences, and that AI use must be declared. This assignment has not been previously submitted for assessment.</p>
-          <p>Signed: Oisín O'Dowd · ID: [TODO student ID] · Date: [TODO e.g. 10 Dec 2026]</p>
+          <p class="decl-sign">Signed: Oisín O'Dowd · ID: [TODO student ID] · Date: [TODO e.g. 10 Dec 2026]</p>
+          </div>
+          <div class="decl-card">
           <h3>Declaration of generative AI &amp; AI-assisted technologies</h3>
           <p class="small">AI assistance used for this draft: template scaffolding, proofreading and formatting of CV-supplied facts (projects, skills, experience). All reflections were reviewed and approved by me; speaker reflections, Career Connect notes and certificates are my own work. Full prompts available on request.</p>
+          </div>
+          </div>
         </section>
 
         <!-- ============ CONTACT ============ -->
         <section id="contact" class="card contact" aria-labelledby="contact-h">
           <h2 id="contact-h">Let's talk residencies</h2>
           <p>I'm seeking a software engineering placement where I can learn from a strong review culture and ship user-facing features — RAG, offline-first mobile, or data-driven tools.</p>
-                      <div class="hero-actions">
-              <a class="btn btn-ghost" href="mailto:oisinodowd22@gmail.com">Email me</a>
+          <p><a class="giant-mail underline-draw" href="mailto:oisinodowd22@gmail.com">oisinodowd22@gmail.com</a></p>
+          <div class="hero-actions">
+            <a class="btn btn-ghost" href="mailto:oisinodowd22@gmail.com">Email me</a>
             <a class="btn btn-linkedin" href="https://www.linkedin.com/in/ois%C3%ADn-o-dowd-33268328a/" target="_blank" rel="noopener">LinkedIn ↗</a>
             <a class="btn btn-ghost" href="https://github.com/oisinodowd" target="_blank" rel="noopener">GitHub</a>
           </div>
